@@ -1,0 +1,36 @@
+      81 sound engines
+PASS  every engine makes sound
+PASS  no engine blows up, even at extreme settings
+      worst timing error 0.99 samples over 30 s
+PASS  every step lands within one sample
+PASS  swing
+PASS  a pitch lock changes only its own step
+PASS  a step can switch to a different engine
+PASS  the next step goes back to the track's own sound
+PASS  clearing a lock restores the step exactly
+      both 0.069, kick muted 0.054, kick solo 0.044, solo+mute 0.000000
+PASS  mute and solo
+      open hat after closed hat: 0.02328 free, 0.00000 choked
+PASS  closed hat cuts the open hat
+PASS  four-note chords play all four notes, in tune
+      ladder    level low/high 0.035/0.038  brightness 0.0004/0.0024  peak at full resonance 0.58
+PASS  filter: ladder
+      diode     level low/high 0.040/0.065  brightness 0.0004/0.0032  peak at full resonance 0.18
+PASS  filter: diode
+      smooth    level low/high 0.044/0.049  brightness 0.0005/0.0033  peak at full resonance 0.09
+PASS  filter: smooth
+      biting    level low/high 0.158/0.169  brightness 0.0023/0.0109  peak at full resonance 0.43
+PASS  filter: biting
+      high-pass level low/high 0.027/0.002  brightness 0.0049/0.0016  peak at full resonance 0.27
+PASS  filter: high-pass
+      band-pass level low/high 0.027/0.003  brightness 0.0011/0.0024  peak at full resonance 0.27
+PASS  filter: band-pass
+      biggest jump: 0.0935 while playing, 0.0908 where the sound changes
+PASS  no click where one sound replaces another
+PASS  same sound at any buffer size
+PASS  12 busy tracks never clip
+      12 busy tracks with filters use 45% of one core here; memory requests while playing: 0
+PASS  never asks for memory while playing
+PASS  keeps up with real time
+      heaviest engines: 200=29.3% 20=3.1% 300=2.5% 21=2.3% 19=1.9% 201=1.7%
+ALL PASSED

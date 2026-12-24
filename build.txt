@@ -1,0 +1,46 @@
+** TEST BUILD SUCCEEDED **
+Test Case '-[SledUITests.SledUITests testIdeasAndSaving]' started.
+Test Case '-[SledUITests.SledUITests testIdeasAndSaving]' passed (225.161 seconds).
+Test Case '-[SledUITests.SledUITests testWholeInstrument]' started.
+Test Case '-[SledUITests.SledUITests testWholeInstrument]' passed (51.204 seconds).
+** TEST EXECUTE SUCCEEDED **
+    t =    42.04s     Find the "play" Any
+    t =    42.27s     Check for interrupting elements affecting "play" Button
+    t =    42.79s     Synthesize event
+    t =    43.25s     Wait for com.technophobester.sled to idle
+    t =    43.55s Find the "play" Any
+    t =    46.70s Find the Target Application 'com.technophobester.sled'
+    t =    47.06s Added attachment named '6 playing'
+    t =    47.06s Tap "track8" Any
+    t =    47.06s     Wait for com.technophobester.sled to idle
+    t =    47.09s     Find the "track8" Any
+    t =    47.62s     Check for interrupting elements affecting "track8" Button
+    t =    48.39s     Synthesize event
+    t =    48.92s     Wait for com.technophobester.sled to idle
+    t =    49.07s Find the Target Application 'com.technophobester.sled'
+    t =    49.36s Added attachment named '7 bass'
+    t =    49.37s Tap "play" Any
+    t =    49.37s     Wait for com.technophobester.sled to idle
+    t =    49.42s     Find the "play" Any
+    t =    49.52s     Check for interrupting elements affecting "play" Button
+    t =    50.06s     Synthesize event
+    t =    50.55s     Wait for com.technophobester.sled to idle
+    t =    50.61s Find the "play" Any
+    t =    50.73s Tear Down
+Test Case '-[SledUITests.SledUITests testWholeInstrument]' passed (51.204 seconds).
+Test Suite 'SledUITests' passed at 2026-12-24 20:24:28.344.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 276.365 (276.367) seconds
+Test Suite 'SledUITests.xctest' passed at 2026-12-24 20:24:28.345.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 276.365 (276.369) seconds
+Test Suite 'All tests' passed at 2026-12-24 20:24:28.346.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 276.365 (276.372) seconds
+2026-12-24 20:24:30.123 xcodebuild[16990:44435] [MT] IDETestOperationsObserverDebug: 363.928 elapsed -- Testing started completed.
+2026-12-24 20:24:30.123 xcodebuild[16990:44435] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-24 20:24:30.130 xcodebuild[16990:44435] [MT] IDETestOperationsObserverDebug: 363.928 sec, +363.928 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/Sled/Sled/out/r.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
