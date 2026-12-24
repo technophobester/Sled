@@ -38,7 +38,7 @@ struct Header: View {
                 Button { box.tempo(1) } label: { Image(systemName: "plus").frame(width: 40, height: 44) }.accessibilityLabel("Faster")
             }.buttonRepeatBehavior(.enabled).background(Color(.secondarySystemBackground), in: Capsule())
             Spacer()
-            Button("Undo") { box.undo() }.disabled(!box.canUndo).frame(height: 44).padding(.horizontal, 16)
+            Button("Undo") { box.undo() }.opacity(box.canUndo ? 1 : 0.4).disabled(!box.canUndo).frame(height: 44).padding(.horizontal, 16)
                 .background(Color(.secondarySystemBackground), in: Capsule()).accessibilityIdentifier("undo")
         }.font(.body.weight(.semibold)).foregroundStyle(.primary)
     }
@@ -124,8 +124,8 @@ struct Controls: View {
                         }
                     } label: {
                         VStack(spacing: 0) {
-                            Text(box.currentSound.name).font(.headline).foregroundStyle(.primary)
-                            Text(Engine.name(e)).font(.footnote).foregroundStyle(.secondary)
+                            Text(box.currentSound.name).font(.headline).foregroundStyle(Color.primary)
+                            Text(Engine.name(e)).font(.footnote).foregroundStyle(Color(.secondaryLabel))
                         }.frame(maxWidth: .infinity, minHeight: 44)
                     }.accessibilityIdentifier("sound")
                     Button { box.browse(1) } label: { Image(systemName: "chevron.right").frame(width: 44, height: 44) }.accessibilityLabel("Next sound").accessibilityIdentifier("next")
@@ -198,13 +198,13 @@ struct Pad: View {
                 Circle().fill(box.track.hue).frame(width: active ? 42 : 34, height: active ? 42 : 34)
                     .overlay(Circle().stroke(.white, lineWidth: box.isLocked(x) || box.isLocked(y) ? 4 : 0)).position(at)
             }
-            .contentShape(Rectangle())
-            .gesture(DragGesture(minimumDistance: 0)
-                .onChanged { d in
-                    if !active { active = true; box.remember() }
-                    box.set([x: Float(min(1, max(0, (d.location.x - r) / (w - 2 * r)))), y: Float(min(1, max(0, (h - r - d.location.y) / (h - 2 * r))))])
+            .overlay(Touch { phase, at, size in
+                if phase == .began { active = true; box.remember() }
+                if phase != .cancelled {
+                    box.set([x: Float(min(1, max(0, (at.x - r) / (size.width - 2 * r)))), y: Float(min(1, max(0, (size.height - r - at.y) / (size.height - 2 * r))))])
                 }
-                .onEnded { _ in active = false; box.hear() })
+                if phase == .ended || phase == .cancelled { active = false; box.hear() }
+            })
         }
         .clipShape(RoundedRectangle(cornerRadius: 18))
         .accessibilityElement().accessibilityLabel("\(nx) and \(ny)").accessibilityValue("\(Int(box.value(x) * 100)), \(Int(box.value(y) * 100))").accessibilityIdentifier("pad\(x)")
@@ -217,7 +217,8 @@ struct Bar: View {
     let p: Int, name: String, range: ClosedRange<Float>
     var step: Float = 0
     let say: (Float) -> String
-    @State private var start: Float?
+    @State private var start: (Float, CGFloat)?
+    @State private var moved = false
     var body: some View {
         GeometryReader { g in
             let v = box.value(p), span = range.upperBound - range.lowerBound, f = CGFloat((v - range.lowerBound) / span)
@@ -227,15 +228,18 @@ struct Bar: View {
                 HStack(spacing: 4) { Text(name).lineLimit(1).minimumScaleFactor(0.65); Spacer(minLength: 2); Text(say(v)).monospacedDigit().lineLimit(1) }
                     .font(.system(size: 14, weight: .semibold)).padding(.horizontal, 10)
             }
-            .contentShape(Rectangle())
-            .gesture(DragGesture(minimumDistance: 2)
-                .onChanged { d in
-                    if start == nil { start = v; box.remember() }
-                    var n = min(range.upperBound, max(range.lowerBound, (start ?? v) + Float(d.translation.width / g.size.width) * span))
+            .overlay(Touch { phase, at, size in
+                switch phase {
+                case .began: start = (box.value(p), at.x); moved = false
+                case .moved:
+                    guard let (from, x) = start, moved || abs(at.x - x) > 3 else { return }
+                    if !moved { moved = true; box.remember() }
+                    var n = min(range.upperBound, max(range.lowerBound, from + Float((at.x - x) / size.width) * span))
                     if step > 0 { n = (n / step).rounded() * step }
-                    if n != v { box.set([p: n]) }
+                    if n != box.value(p) { box.set([p: n]) }
+                default: start = nil; if moved { box.hear() }
                 }
-                .onEnded { _ in start = nil; box.hear() })
+            })
         }
         .frame(minHeight: 42, maxHeight: 54).clipShape(RoundedRectangle(cornerRadius: 12))
         .accessibilityElement().accessibilityLabel(name).accessibilityValue(say(box.value(p))).accessibilityIdentifier("bar\(p)")
@@ -288,10 +292,9 @@ struct StepButton: View {
             .overlay(alignment: .topLeading) { Text("\(step % 16 + 1)").font(.system(size: 13, weight: .semibold)).foregroundStyle(s.on ? .white : .secondary).padding(8) }
             .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Color.primary, lineWidth: pinned ? 4 : now ? 2.5 : 0))
             .scaleEffect(pressed ? 0.95 : 1).frame(height: 50)
-            .contentShape(Rectangle())
-            .gesture(DragGesture(minimumDistance: 0)
-                .onChanged { _ in
-                    guard !pressed else { return }
+            .overlay(Touch { phase, _, _ in
+                switch phase {
+                case .began:
                     pressed = true; heldLong = false
                     waiting = Task { @MainActor in
                         try? await Task.sleep(for: .milliseconds(280))
@@ -300,11 +303,13 @@ struct StepButton: View {
                         if box.pins.contains(step) { box.pins.remove(step) } else { box.pins.insert(step) }
                         UIImpactFeedbackGenerator(style: .medium).impactOccurred()
                     }
-                }
-                .onEnded { _ in
+                case .moved: break
+                case .ended:
                     waiting?.cancel(); pressed = false
                     if !heldLong { box.toggle(step: step) } else if box.wroteWhileHeld { box.pins.remove(step) }
-                })
+                case .cancelled: waiting?.cancel(); pressed = false
+                }
+            })
             .accessibilityElement().accessibilityLabel("Step \(step + 1)").accessibilityValue(s.on ? "on" : "off").accessibilityAddTraits(.isButton)
             .accessibilityAction { box.toggle(step: step) }.accessibilityIdentifier("step\(step)")
     }

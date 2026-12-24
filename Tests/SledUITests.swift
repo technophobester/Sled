@@ -11,6 +11,7 @@ import XCTest
 
     func testWholeInstrument() throws {
         XCTAssertTrue(el("play").waitForExistence(timeout: 20)); shot("1 start")
+        el("track1").tap(); XCTAssertEqual(el("target").label, "Snare", "an ordinary button"); el("track0").tap()
         // steps
         XCTAssertEqual(value("step1"), "off"); el("step1").tap(); XCTAssertEqual(value("step1"), "on")
         el("undo").tap(); XCTAssertEqual(value("step1"), "off", "undo")

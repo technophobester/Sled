@@ -75,8 +75,8 @@ struct TrackState: Equatable {
         let gold = Color(red: 0.66, green: 0.39, blue: 0), plum = Color(red: 0.71, green: 0.18, blue: 0.77)
         var t = [TrackState("Kick", red, "Kick 01", level: 0.95), TrackState("Snare", pink, "Snare 01", level: 0.7),
                  TrackState("Hat", gold, "Hat 01", level: 0.55, pan: 0.15), TrackState("Open", gold, "Hat 03", level: 0.5, pan: 0.15),
-                 TrackState("Clap", pink, "Clap 01", level: 0.75), TrackState("Low tom", plum, "Tom 06", level: 0.7, pan: -0.3),
-                 TrackState("High tom", plum, "Tom 03", level: 0.65, pan: 0.3), TrackState("Cymbal", gold, "Cymbal 01", level: 0.5, pan: -0.2),
+                 TrackState("Clap", pink, "Clap 01", level: 0.75), TrackState("Lo tom", plum, "Tom 06", level: 0.7, pan: -0.3),
+                 TrackState("Hi tom", plum, "Tom 03", level: 0.65, pan: 0.3), TrackState("Cymbal", gold, "Cymbal 01", level: 0.5, pan: -0.2),
                  TrackState("Bass", Color(red: 0.44, green: 0.25, blue: 0.96), "Bass 01", level: 0.75),
                  TrackState("Lead", Color(red: 0.1, green: 0.38, blue: 0.94), "Lead 08", level: 0.5, pan: 0.1),
                  TrackState("Chord", Color(red: 0.03, green: 0.5, blue: 0.32), "Chord 06", level: 0.6),
