@@ -1,0 +1,1856 @@
+[
+{
+"name": "Kick 01",
+"family": "Kick",
+"engine": 21,
+"controls": [
+0.49,
+0.7,
+0.322,
+0.05,
+0.839
+],
+"note": 30,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.903
+},
+{
+"name": "Kick 02",
+"family": "Kick",
+"engine": 400,
+"controls": [
+0.406,
+0.687,
+0.288,
+0.566
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.941
+},
+{
+"name": "Kick 03",
+"family": "Kick",
+"engine": 402,
+"controls": [
+0.123,
+0.53,
+0.423,
+0.024
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.748
+},
+{
+"name": "Kick 04",
+"family": "Kick",
+"engine": 402,
+"controls": [
+0.08,
+0.961,
+0.31,
+0.332
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.898
+},
+{
+"name": "Kick 05",
+"family": "Kick",
+"engine": 400,
+"controls": [
+0.538,
+0.32,
+0.881,
+0.473
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.942
+},
+{
+"name": "Kick 06",
+"family": "Kick",
+"engine": 134,
+"controls": [
+0.311,
+0.262
+],
+"note": 32,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.351
+},
+{
+"name": "Kick 07",
+"family": "Kick",
+"engine": 21,
+"controls": [
+0.848,
+0.455,
+0.24,
+0.193,
+0.309
+],
+"note": 33,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.957
+},
+{
+"name": "Kick 08",
+"family": "Kick",
+"engine": 20,
+"controls": [
+0.872,
+0.06,
+0.23,
+0.799,
+0.292
+],
+"note": 24,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 2.539
+},
+{
+"name": "Kick 09",
+"family": "Kick",
+"engine": 133,
+"controls": [
+0.515,
+0.772
+],
+"note": 31,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.517
+},
+{
+"name": "Kick 10",
+"family": "Kick",
+"engine": 134,
+"controls": [
+0.21,
+0.499
+],
+"note": 32,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.941
+},
+{
+"name": "Kick 11",
+"family": "Kick",
+"engine": 21,
+"controls": [
+0.43,
+0.706,
+0.665,
+0.781,
+0.07
+],
+"note": 30,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.512
+},
+{
+"name": "Kick 12",
+"family": "Kick",
+"engine": 400,
+"controls": [
+0.428,
+0.842,
+0.838,
+0.258
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.983
+},
+{
+"name": "Snare 01",
+"family": "Snare",
+"engine": 401,
+"controls": [
+0.53,
+0.733,
+0.525,
+0.591
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.884
+},
+{
+"name": "Snare 02",
+"family": "Snare",
+"engine": 403,
+"controls": [
+0.341,
+0.361,
+0.575,
+0.968
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.921
+},
+{
+"name": "Snare 03",
+"family": "Snare",
+"engine": 22,
+"controls": [
+0.545,
+0.174,
+0.494,
+0.911,
+0.6
+],
+"note": 58,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.912
+},
+{
+"name": "Snare 04",
+"family": "Snare",
+"engine": 403,
+"controls": [
+0.274,
+0.933,
+0.267,
+0.969
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.946
+},
+{
+"name": "Snare 05",
+"family": "Snare",
+"engine": 401,
+"controls": [
+0.462,
+0.262,
+0.947,
+0.766
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.873
+},
+{
+"name": "Snare 06",
+"family": "Snare",
+"engine": 401,
+"controls": [
+0.549,
+0.131,
+0.827,
+0.522
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.876
+},
+{
+"name": "Snare 07",
+"family": "Snare",
+"engine": 403,
+"controls": [
+0.463,
+0.257,
+0.545,
+0.803
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.935
+},
+{
+"name": "Snare 08",
+"family": "Snare",
+"engine": 22,
+"controls": [
+0.455,
+0.864,
+0.247,
+0.869,
+0.828
+],
+"note": 54,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.138
+},
+{
+"name": "Snare 09",
+"family": "Snare",
+"engine": 300,
+"controls": [
+0.928,
+0.454,
+0.423,
+0.161,
+0.117,
+0.558,
+0.838,
+0.851,
+0.37,
+0.511,
+0.101,
+0.003,
+0.413,
+0.614
+],
+"note": 48,
+"gate": 0.16,
+"attack": 0.001,
+"fade": 0,
+"trim": 4.799
+},
+{
+"name": "Snare 10",
+"family": "Snare",
+"engine": 401,
+"controls": [
+0.136,
+0.409,
+0.382,
+0.861
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.348
+},
+{
+"name": "Snare 11",
+"family": "Snare",
+"engine": 22,
+"controls": [
+0.375,
+0.0,
+0.062,
+0.085,
+0.864
+],
+"note": 50,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.766
+},
+{
+"name": "Snare 12",
+"family": "Snare",
+"engine": 136,
+"controls": [
+0.447,
+0.155
+],
+"note": 56,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.966
+},
+{
+"name": "Hat 01",
+"family": "Hat",
+"engine": 23,
+"controls": [
+0.256,
+0.89,
+0.208,
+0.019,
+0.658
+],
+"note": 69,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.906
+},
+{
+"name": "Hat 02",
+"family": "Hat",
+"engine": 23,
+"controls": [
+0.825,
+0.187,
+0.625,
+0.586,
+0.413
+],
+"note": 76,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.448
+},
+{
+"name": "Hat 03",
+"family": "Hat",
+"engine": 23,
+"controls": [
+0.028,
+0.933,
+0.746,
+0.57,
+0.46
+],
+"note": 69,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 2.144
+},
+{
+"name": "Hat 04",
+"family": "Hat",
+"engine": 135,
+"controls": [
+0.442,
+0.426
+],
+"note": 72,
+"gate": 0,
+"attack": 0.001,
+"fade": 0.06,
+"trim": 2.933
+},
+{
+"name": "Hat 05",
+"family": "Hat",
+"engine": 23,
+"controls": [
+0.71,
+0.232,
+0.41,
+0.864,
+0.253
+],
+"note": 76,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.669
+},
+{
+"name": "Hat 06",
+"family": "Hat",
+"engine": 141,
+"controls": [
+0.622,
+0.229
+],
+"note": 115,
+"gate": 0,
+"attack": 0.001,
+"fade": 0.05,
+"trim": 1.55
+},
+{
+"name": "Hat 07",
+"family": "Hat",
+"engine": 23,
+"controls": [
+0.194,
+0.897,
+0.479,
+0.24,
+0.179
+],
+"note": 69,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.675
+},
+{
+"name": "Hat 08",
+"family": "Hat",
+"engine": 143,
+"controls": [
+0.682,
+0.711
+],
+"note": 115,
+"gate": 0,
+"attack": 0.001,
+"fade": 0.05,
+"trim": 0.912
+},
+{
+"name": "Hat 09",
+"family": "Hat",
+"engine": 404,
+"controls": [
+0.755,
+0.203,
+0.104,
+0.113
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.198
+},
+{
+"name": "Hat 10",
+"family": "Hat",
+"engine": 143,
+"controls": [
+0.815,
+0.379
+],
+"note": 100,
+"gate": 0,
+"attack": 0.001,
+"fade": 0.05,
+"trim": 0.85
+},
+{
+"name": "Hat 11",
+"family": "Hat",
+"engine": 135,
+"controls": [
+0.907,
+0.614
+],
+"note": 50,
+"gate": 0,
+"attack": 0.001,
+"fade": 0.3,
+"trim": 2.861
+},
+{
+"name": "Hat 12",
+"family": "Hat",
+"engine": 143,
+"controls": [
+0.272,
+0.552
+],
+"note": 115,
+"gate": 0,
+"attack": 0.001,
+"fade": 0.05,
+"trim": 1.013
+},
+{
+"name": "Cymbal 01",
+"family": "Cymbal",
+"engine": 23,
+"controls": [
+0.588,
+0.871,
+0.627,
+0.403,
+0.087
+],
+"note": 70,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.984
+},
+{
+"name": "Cymbal 02",
+"family": "Cymbal",
+"engine": 135,
+"controls": [
+0.727,
+0.493
+],
+"note": 75,
+"gate": 0,
+"attack": 0.001,
+"fade": 1.4,
+"trim": 1.768
+},
+{
+"name": "Cymbal 03",
+"family": "Cymbal",
+"engine": 23,
+"controls": [
+0.197,
+0.742,
+0.932,
+0.852,
+0.851
+],
+"note": 55,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.865
+},
+{
+"name": "Cymbal 04",
+"family": "Cymbal",
+"engine": 135,
+"controls": [
+0.983,
+0.531
+],
+"note": 45,
+"gate": 0,
+"attack": 0.001,
+"fade": 1.4,
+"trim": 4.455
+},
+{
+"name": "Cymbal 05",
+"family": "Cymbal",
+"engine": 23,
+"controls": [
+0.656,
+0.9,
+0.937,
+0.117,
+0.059
+],
+"note": 70,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 2.06
+},
+{
+"name": "Cymbal 06",
+"family": "Cymbal",
+"engine": 135,
+"controls": [
+0.95,
+0.193
+],
+"note": 75,
+"gate": 0,
+"attack": 0.001,
+"fade": 1.4,
+"trim": 2.595
+},
+{
+"name": "Cymbal 07",
+"family": "Cymbal",
+"engine": 300,
+"controls": [
+0.651,
+0.807,
+0.627,
+0.283,
+0.844,
+0.246,
+0.915,
+0.104,
+0.727,
+0.569,
+0.187,
+0.828,
+0.016,
+0.891
+],
+"note": 84,
+"gate": 0.16,
+"attack": 0.001,
+"fade": 0,
+"trim": 2.118
+},
+{
+"name": "Cymbal 08",
+"family": "Cymbal",
+"engine": 23,
+"controls": [
+0.657,
+0.769,
+0.709,
+0.313,
+0.88
+],
+"note": 70,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.582
+},
+{
+"name": "Cymbal 09",
+"family": "Cymbal",
+"engine": 20,
+"controls": [
+0.415,
+0.943,
+0.311,
+0.085,
+0.157
+],
+"note": 72,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.884
+},
+{
+"name": "Cymbal 10",
+"family": "Cymbal",
+"engine": 300,
+"controls": [
+0.261,
+0.598,
+0.5,
+0.383,
+0.573,
+0.273,
+0.77,
+0.58,
+0.979,
+0.268,
+0.829,
+0.877,
+0.451,
+0.524
+],
+"note": 84,
+"gate": 0.16,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.587
+},
+{
+"name": "Cymbal 11",
+"family": "Cymbal",
+"engine": 300,
+"controls": [
+0.177,
+0.106,
+0.601,
+0.723,
+0.901,
+0.591,
+0.893,
+0.186,
+0.802,
+0.501,
+0.994,
+0.721,
+0.307,
+0.239
+],
+"note": 72,
+"gate": 0.16,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.658
+},
+{
+"name": "Cymbal 12",
+"family": "Cymbal",
+"engine": 135,
+"controls": [
+0.756,
+0.614
+],
+"note": 45,
+"gate": 0,
+"attack": 0.001,
+"fade": 1.4,
+"trim": 1.527
+},
+{
+"name": "Tom 01",
+"family": "Tom",
+"engine": 21,
+"controls": [
+0.017,
+0.112,
+0.419,
+0.661,
+0.35
+],
+"note": 48,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 4.406
+},
+{
+"name": "Tom 02",
+"family": "Tom",
+"engine": 402,
+"controls": [
+0.213,
+0.565,
+0.429,
+0.15
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.89
+},
+{
+"name": "Tom 03",
+"family": "Tom",
+"engine": 402,
+"controls": [
+0.389,
+0.629,
+0.357,
+0.099
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.887
+},
+{
+"name": "Tom 04",
+"family": "Tom",
+"engine": 21,
+"controls": [
+0.13,
+0.61,
+0.483,
+0.067,
+0.068
+],
+"note": 43,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 2.329
+},
+{
+"name": "Tom 05",
+"family": "Tom",
+"engine": 200,
+"controls": [
+0.079,
+0.335,
+0.313,
+0.625
+],
+"note": 52,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.823
+},
+{
+"name": "Tom 06",
+"family": "Tom",
+"engine": 133,
+"controls": [
+0.332,
+0.022
+],
+"note": 38,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 2.616
+},
+{
+"name": "Tom 07",
+"family": "Tom",
+"engine": 402,
+"controls": [
+0.28,
+0.15,
+0.575,
+0.127
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.857
+},
+{
+"name": "Tom 08",
+"family": "Tom",
+"engine": 402,
+"controls": [
+0.436,
+0.329,
+0.342,
+0.506
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.896
+},
+{
+"name": "Tom 09",
+"family": "Tom",
+"engine": 19,
+"controls": [
+0.939,
+0.058,
+0.017,
+0.502,
+0.352
+],
+"note": 50,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 20.647
+},
+{
+"name": "Tom 10",
+"family": "Tom",
+"engine": 402,
+"controls": [
+0.318,
+0.731,
+0.253,
+0.186
+],
+"note": 0,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 0.893
+},
+{
+"name": "Tom 11",
+"family": "Tom",
+"engine": 300,
+"controls": [
+0.936,
+0.62,
+0.935,
+0.999,
+0.979,
+0.515,
+0.744,
+0.184,
+0.173,
+0.881,
+0.231,
+0.105,
+0.721,
+0.103
+],
+"note": 45,
+"gate": 0.16,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.856
+},
+{
+"name": "Tom 12",
+"family": "Tom",
+"engine": 133,
+"controls": [
+0.488,
+0.999
+],
+"note": 43,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.278
+},
+{
+"name": "Bass 01",
+"family": "Bass",
+"engine": 101,
+"controls": [
+0.396,
+0.573
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.002,
+"fade": 0.35,
+"trim": 0.671
+},
+{
+"name": "Bass 02",
+"family": "Bass",
+"engine": 137,
+"controls": [
+0.736,
+0.653
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.002,
+"fade": 0.35,
+"trim": 0.852
+},
+{
+"name": "Bass 03",
+"family": "Bass",
+"engine": 11,
+"controls": [
+0.77,
+0.175,
+0.169,
+0.781,
+0.615
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.001,
+"fade": 0,
+"trim": 2.416
+},
+{
+"name": "Bass 04",
+"family": "Bass",
+"engine": 5,
+"controls": [
+0.858,
+0.568,
+0.777,
+0.718,
+0.421
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.461
+},
+{
+"name": "Bass 05",
+"family": "Bass",
+"engine": 300,
+"controls": [
+0.057,
+0.272,
+0.054,
+0.437,
+0.136,
+0.47,
+0.235,
+0.733,
+0.047,
+0.812,
+0.778,
+0.656,
+0.623,
+0.62
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.001,
+"fade": 0,
+"trim": 2.051
+},
+{
+"name": "Bass 06",
+"family": "Bass",
+"engine": 112,
+"controls": [
+0.454,
+0.971
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.002,
+"fade": 0.35,
+"trim": 0.958
+},
+{
+"name": "Bass 07",
+"family": "Bass",
+"engine": 108,
+"controls": [
+0.396,
+0.573
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.002,
+"fade": 0.35,
+"trim": 1.033
+},
+{
+"name": "Bass 08",
+"family": "Bass",
+"engine": 202,
+"controls": [
+0.389,
+0.949,
+0.431,
+0.317
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.001,
+"fade": 0,
+"trim": 2.814
+},
+{
+"name": "Bass 09",
+"family": "Bass",
+"engine": 139,
+"controls": [
+0.617,
+0.964
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.002,
+"fade": 0.35,
+"trim": 0.926
+},
+{
+"name": "Bass 10",
+"family": "Bass",
+"engine": 13,
+"controls": [
+0.976,
+0.256,
+0.715,
+0.554,
+0.344
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.548
+},
+{
+"name": "Bass 11",
+"family": "Bass",
+"engine": 10,
+"controls": [
+0.976,
+0.256,
+0.715,
+0.554,
+0.344
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.281
+},
+{
+"name": "Bass 12",
+"family": "Bass",
+"engine": 138,
+"controls": [
+0.281,
+0.197
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.002,
+"fade": 0.35,
+"trim": 0.888
+},
+{
+"name": "Bass 13",
+"family": "Bass",
+"engine": 113,
+"controls": [
+0.791,
+0.936
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.002,
+"fade": 0.35,
+"trim": 1.901
+},
+{
+"name": "Bass 14",
+"family": "Bass",
+"engine": 12,
+"controls": [
+0.16,
+0.067,
+0.006,
+0.334,
+0.293
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.125
+},
+{
+"name": "Bass 15",
+"family": "Bass",
+"engine": 124,
+"controls": [
+0.082,
+0.416
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.002,
+"fade": 0.35,
+"trim": 0.994
+},
+{
+"name": "Bass 16",
+"family": "Bass",
+"engine": 103,
+"controls": [
+0.923,
+0.057
+],
+"note": 33,
+"gate": 1.44,
+"attack": 0.002,
+"fade": 0.35,
+"trim": 0.854
+},
+{
+"name": "Lead 01",
+"family": "Lead",
+"engine": 11,
+"controls": [
+0.298,
+0.005,
+0.672,
+0.204,
+0.444
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.001,
+"fade": 0,
+"trim": 5.32
+},
+{
+"name": "Lead 02",
+"family": "Lead",
+"engine": 128,
+"controls": [
+0.944,
+0.583
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.213
+},
+{
+"name": "Lead 03",
+"family": "Lead",
+"engine": 7,
+"controls": [
+0.078,
+0.486,
+0.615,
+0.123,
+0.562
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.517
+},
+{
+"name": "Lead 04",
+"family": "Lead",
+"engine": 113,
+"controls": [
+0.677,
+0.801
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.004,
+"fade": 0.3,
+"trim": 1.893
+},
+{
+"name": "Lead 05",
+"family": "Lead",
+"engine": 12,
+"controls": [
+0.614,
+0.32,
+0.103,
+0.924,
+0.388
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.338
+},
+{
+"name": "Lead 06",
+"family": "Lead",
+"engine": 103,
+"controls": [
+0.123,
+0.17
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.004,
+"fade": 0.3,
+"trim": 1.235
+},
+{
+"name": "Lead 07",
+"family": "Lead",
+"engine": 106,
+"controls": [
+0.804,
+0.372
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.004,
+"fade": 0.3,
+"trim": 1.246
+},
+{
+"name": "Lead 08",
+"family": "Lead",
+"engine": 10,
+"controls": [
+0.746,
+0.504,
+0.415,
+0.839,
+0.315
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.495
+},
+{
+"name": "Lead 09",
+"family": "Lead",
+"engine": 13,
+"controls": [
+0.987,
+0.772,
+0.914,
+0.761,
+0.901
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.593
+},
+{
+"name": "Lead 10",
+"family": "Lead",
+"engine": 300,
+"controls": [
+0.088,
+0.35,
+0.574,
+0.099,
+0.543,
+0.633,
+0.045,
+0.388,
+0.68,
+0.996,
+0.455,
+0.906,
+0.184,
+0.707
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.001,
+"fade": 0,
+"trim": 2.952
+},
+{
+"name": "Lead 11",
+"family": "Lead",
+"engine": 203,
+"controls": [
+0.983,
+0.314,
+0.321,
+0.359
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.33
+},
+{
+"name": "Lead 12",
+"family": "Lead",
+"engine": 19,
+"controls": [
+0.286,
+0.521,
+0.949,
+0.481,
+0.81
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.001,
+"fade": 0,
+"trim": 2.663
+},
+{
+"name": "Lead 13",
+"family": "Lead",
+"engine": 202,
+"controls": [
+0.43,
+0.683,
+0.663,
+0.997
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.453
+},
+{
+"name": "Lead 14",
+"family": "Lead",
+"engine": 130,
+"controls": [
+0.269,
+0.762
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.004,
+"fade": 0.3,
+"trim": 3.701
+},
+{
+"name": "Lead 15",
+"family": "Lead",
+"engine": 139,
+"controls": [
+0.631,
+0.237
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.004,
+"fade": 0.3,
+"trim": 0.847
+},
+{
+"name": "Lead 16",
+"family": "Lead",
+"engine": 137,
+"controls": [
+0.617,
+0.964
+],
+"note": 64,
+"gate": 2.8,
+"attack": 0.004,
+"fade": 0.3,
+"trim": 0.91
+},
+{
+"name": "Chord 01",
+"family": "Chord",
+"engine": 101,
+"controls": [
+0.269,
+0.762
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.02,
+"fade": 0.9,
+"trim": 0.765
+},
+{
+"name": "Chord 02",
+"family": "Chord",
+"engine": 5,
+"controls": [
+0.969,
+0.71,
+0.246,
+0.024,
+0.827
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.242
+},
+{
+"name": "Chord 03",
+"family": "Chord",
+"engine": 113,
+"controls": [
+0.677,
+0.801
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.02,
+"fade": 0.9,
+"trim": 1.913
+},
+{
+"name": "Chord 04",
+"family": "Chord",
+"engine": 12,
+"controls": [
+0.555,
+0.095,
+0.498,
+0.09,
+0.118
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.15
+},
+{
+"name": "Chord 05",
+"family": "Chord",
+"engine": 7,
+"controls": [
+0.22,
+0.346,
+0.393,
+0.683,
+0.219
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.552
+},
+{
+"name": "Chord 06",
+"family": "Chord",
+"engine": 13,
+"controls": [
+0.976,
+0.256,
+0.715,
+0.554,
+0.344
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.571
+},
+{
+"name": "Chord 07",
+"family": "Chord",
+"engine": 125,
+"controls": [
+0.057,
+0.257
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.02,
+"fade": 0.9,
+"trim": 0.885
+},
+{
+"name": "Chord 08",
+"family": "Chord",
+"engine": 203,
+"controls": [
+0.756,
+0.431,
+0.652,
+0.606
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.282
+},
+{
+"name": "Chord 09",
+"family": "Chord",
+"engine": 202,
+"controls": [
+0.225,
+0.618,
+0.728,
+0.672
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.586
+},
+{
+"name": "Chord 10",
+"family": "Chord",
+"engine": 106,
+"controls": [
+0.944,
+0.583
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.02,
+"fade": 0.9,
+"trim": 1.407
+},
+{
+"name": "Chord 11",
+"family": "Chord",
+"engine": 19,
+"controls": [
+0.534,
+0.611,
+0.13,
+0.344,
+0.628
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.001,
+"fade": 0,
+"trim": 5.658
+},
+{
+"name": "Chord 12",
+"family": "Chord",
+"engine": 11,
+"controls": [
+0.883,
+0.47,
+0.023,
+0.697,
+0.064
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.874
+},
+{
+"name": "Chord 13",
+"family": "Chord",
+"engine": 103,
+"controls": [
+0.857,
+0.522
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.02,
+"fade": 0.9,
+"trim": 0.914
+},
+{
+"name": "Chord 14",
+"family": "Chord",
+"engine": 129,
+"controls": [
+0.923,
+0.057
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.02,
+"fade": 0.9,
+"trim": 0.969
+},
+{
+"name": "Chord 15",
+"family": "Chord",
+"engine": 139,
+"controls": [
+0.617,
+0.964
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.02,
+"fade": 0.9,
+"trim": 0.991
+},
+{
+"name": "Chord 16",
+"family": "Chord",
+"engine": 0,
+"controls": [
+0.139,
+0.38,
+0.837,
+0.569,
+0.498
+],
+"note": 57,
+"gate": 5.6,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.27
+},
+{
+"name": "Clap 01",
+"family": "Clap",
+"engine": 500,
+"controls": [
+0.02,
+0.23,
+0.16,
+0.96
+],
+"note": 48,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.669
+},
+{
+"name": "Clap 02",
+"family": "Clap",
+"engine": 500,
+"controls": [
+0.11,
+0.58,
+0.39,
+0.12
+],
+"note": 48,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.242
+},
+{
+"name": "Clap 03",
+"family": "Clap",
+"engine": 500,
+"controls": [
+0.22,
+0.7,
+0.07,
+0.47
+],
+"note": 48,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.31
+},
+{
+"name": "Clap 04",
+"family": "Clap",
+"engine": 500,
+"controls": [
+0.45,
+0.18,
+0.28,
+0.98
+],
+"note": 48,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.522
+},
+{
+"name": "Clap 05",
+"family": "Clap",
+"engine": 500,
+"controls": [
+0.1,
+0.21,
+0.45,
+0.33
+],
+"note": 48,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.52
+},
+{
+"name": "Clap 06",
+"family": "Clap",
+"engine": 500,
+"controls": [
+0.52,
+0.58,
+0.14,
+0.97
+],
+"note": 48,
+"gate": 0,
+"attack": 0.001,
+"fade": 0,
+"trim": 1.421
+}
+]

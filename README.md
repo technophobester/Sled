@@ -1,6 +1,6 @@
 # Sled
 
-Open-source groovebox for iPhone. Early days: right now it plays one kick drum, to prove the build.
+Open-source groovebox for iPhone. Early days: 12 tracks, 64 steps, per-step sound changes, mute and solo, and 81 sound engines work. Samples, effects, song files and export do not exist yet.
 
 - `Core/` sound engine (C++), `App/` iPhone app (Swift), `Vendor/` other people's open-source code
 - Test the sound core on any computer: `./run-core-tests.sh`
@@ -8,4 +8,10 @@ Open-source groovebox for iPhone. Early days: right now it plays one kick drum, 
 
 ## License and credits
 
-GPL-3.0-or-later. The kick model is from Emilie Gillet's open-source Eurorack code (MIT, see `Vendor/mutable/LICENSE.txt`). Not affiliated with or endorsed by her.
+GPL-3.0-or-later.
+
+- Most sound engines are Emilie Gillet's open-source Eurorack code (MIT, `Vendor/mutable/LICENSE.txt`), with the factory FM presets removed.
+- The filters are sst-filters and sst-basic-blocks by the Surge Synth Team (GPL-3.0, `Vendor/surge/LICENSE.md`).
+- Processor support for the filters is SIMDe (MIT, `Vendor/surge/simde/COPYING`).
+
+Not affiliated with or endorsed by any of them.
