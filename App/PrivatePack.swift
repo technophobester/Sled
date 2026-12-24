@@ -67,7 +67,12 @@ struct PrivatePack: Codable {
 }
 
 /// The progression a song uses: which chart, in which key, and where on its opening/ending map.
-struct SongHarmony: Codable, Equatable { var chart = 0, key = 9, opening = 3, ending = 3 }
+struct SongHarmony: Codable, Equatable {
+    var chart: Int = 0
+    var key: Int = 9
+    var opening: Int = 3
+    var ending: Int = 3
+}
 
 /// Files the app keeps.
 enum Files {
@@ -99,7 +104,27 @@ enum Files {
 
 /// What a saved song contains. Missing pieces fall back to defaults, so old songs keep opening.
 struct SavedSong: Codable {
-    struct Step: Codable { var i: Int, on: Bool, velocity: Float, locks: [Int: Float]?, notes: [Float]?, degree: Int?, mine: Bool? }
-    struct Track: Codable { var name: String?, sound: String, values: [Float], steps: [Step], mute: Bool?, solo: Bool? }
-    var version = 1, name: String?, bpm: Int, length: Int, tracks: [Track], harmony: SongHarmony?
+    struct Step: Codable {
+        var i: Int
+        var on: Bool
+        var velocity: Float
+        var locks: [Int: Float]?
+        var notes: [Float]?
+        var degree: Int?
+        var mine: Bool?
+    }
+    struct Track: Codable {
+        var name: String?
+        var sound: String
+        var values: [Float]
+        var steps: [Step]
+        var mute: Bool?
+        var solo: Bool?
+    }
+    var version: Int = 1
+    var name: String?
+    var bpm: Int
+    var length: Int
+    var tracks: [Track]
+    var harmony: SongHarmony?
 }
