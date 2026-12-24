@@ -5,7 +5,9 @@ concurrency: {group: build, cancel-in-progress: true}
 jobs:
   app:
     if: github.ref == 'refs/heads/main'
-    runs-on: macos-15
+    # Two kinds of free Mac: whichever GitHub has spare reports first.
+    strategy: {fail-fast: false, matrix: {mac: [macos-26-intel, macos-15-intel, macos-26]}}
+    runs-on: ${{ matrix.mac }}
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
@@ -28,9 +30,9 @@ jobs:
           tail -40 build.log >> out/build.txt || true
           xcrun xcresulttool export attachments --path out/r.xcresult --output-path out/shots || true
           rm -rf out/r.xcresult
-      - name: Save results to the ci-results branch
+      - name: Save results to a results branch
         if: always()
         run: |
-          cd out && git init -q -b ci-results && git add -A
+          cd out && git init -q -b results-${{ matrix.mac }} && git add -A
           git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Results for $GITHUB_SHA"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" ci-results
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" results-${{ matrix.mac }}
