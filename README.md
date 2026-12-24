@@ -4,7 +4,7 @@ Open-source groovebox for iPhone. Early days: 12 tracks, 64 steps, per-step soun
 
 - `Core/` sound engine (C++), `App/` iPhone app (Swift), `Vendor/` other people's open-source code
 - Test the sound core on any computer: `./run-core-tests.sh`
-- Build the app on a Mac: `brew install xcodegen && xcodegen && open Sled.xcodeproj`
+- Build the app on a Mac: open `Sled.xcodeproj` in Xcode. After adding files, run `xcodegen` to refresh it.
 
 ## License and credits
 
