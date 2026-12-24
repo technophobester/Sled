@@ -1,0 +1,36 @@
+name: Build
+on: [push, workflow_dispatch]
+permissions: {contents: write}
+concurrency: {group: build, cancel-in-progress: true}
+jobs:
+  app:
+    if: github.ref == 'refs/heads/main'
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sound core tests
+        run: mkdir -p out && set -o pipefail && ./run-core-tests.sh 2>&1 | tee out/core.txt
+      - name: Build and test in the iPhone simulator
+        run: |
+          set -o pipefail
+          which xcodegen || brew install xcodegen
+          xcodegen
+          ID=$(xcrun simctl list devices available | grep -m1 -E 'iPhone' | grep -oE '[0-9A-F-]{36}')
+          xcodebuild test -project Sled.xcodeproj -scheme Sled -destination "id=$ID" \
+            -resultBundlePath out/r.xcresult 2>&1 | tee build.log
+      - name: Collect results
+        if: always()
+        run: |
+          mkdir -p out
+          echo "commit $GITHUB_SHA status ${{ job.status }}" > out/status.txt
+          grep -E 'error:|warning: .*(App|Core)/|Test Case|TEST |XCTAssert' build.log | tail -80 > out/build.txt || true
+          tail -40 build.log >> out/build.txt || true
+          xcrun xcresulttool export attachments --path out/r.xcresult --output-path out/shots || true
+          rm -rf out/r.xcresult
+      - name: Save results to the ci-results branch
+        if: always()
+        run: |
+          cd out && git init -q -b ci-results && git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Results for $GITHUB_SHA"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" ci-results

@@ -1,0 +1,9 @@
+# Private pattern data. Loaded into the app from a file on the phone, never committed.
+/private/
+*.private.*
+*.sledgrids
+maps.json
+harmony.js
+build/
+*.xcodeproj/
+.DS_Store
