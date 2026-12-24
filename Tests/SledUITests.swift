@@ -60,7 +60,7 @@ final class SledUITests: XCTestCase {
         // bass follows the chord, and a step can move along its scale
         el("track8").tap(); el("step2").press(forDuration: 0.6); el("tabTrack").tap(); let note = value("degree"); XCTAssertFalse(note.isEmpty)
         let d = el("degree"); d.coordinate(withNormalizedOffset: CGVector(dx: 0.3, dy: 0.5)).press(forDuration: 0.1, thenDragTo: d.coordinate(withNormalizedOffset: CGVector(dx: 0.6, dy: 0.5)))
-        let moved = value("degree"); XCTAssertNotEqual(moved, note); shot("12 bass note"); el("done").tap()
+        let moved = value("degree"); XCTAssertNotEqual(moved, note); XCTAssertGreaterThan(el("play").frame.minY, 55, "nothing is pushed off the top"); shot("12 bass note"); el("done").tap()
         // name it, start a new one, come back
         el("songs").tap(); let f = el("songName"); XCTAssertTrue(f.waitForExistence(timeout: 10)); f.tap(); f.typeText("My test"); el("saveSong").tap(); shot("13 songs"); el("newSong").tap()
         XCTAssertTrue(el("play").waitForExistence(timeout: 10)); el("track10").tap(); el("tabIdeas").tap(); XCTAssertEqual(value("chordMap"), "", "a new song has no chords")

@@ -91,6 +91,7 @@ struct ChordIdeas: View {
                             RoundedRectangle(cornerRadius: 7).fill(hue.opacity(on ? 1 : home ? 0.38 : 0.13)).padding(1.5).frame(width: w, height: t).offset(x: CGFloat(x) * w, y: CGFloat(y) * t)
                         }
                     }
+                    .frame(width: g.size.width, height: g.size.height, alignment: .topLeading)
                     .overlay(Touch { phase, at, size in
                         guard phase != .cancelled else { return }
                         var n = h; n.opening = min(6, max(0, Int(at.x / size.width * 7))); n.ending = min(6, max(0, Int(at.y / size.height * 7)))
@@ -155,7 +156,7 @@ struct DegreeBar: View {
                 if phase == .moved, let (from, x) = start { let n = min(14, max(-7, from + Int(((at.x - x) / size.width * 21).rounded()))); if n != box.track.steps[step].degree { box.setDegree(n) } }
                 if phase == .ended { box.hear() }
             })
-        }.frame(minHeight: 42, maxHeight: 54).clipShape(RoundedRectangle(cornerRadius: 12))
+        }.frame(minHeight: 28, maxHeight: 54).clipShape(RoundedRectangle(cornerRadius: 12))
         .accessibilityElement().accessibilityLabel("Note in the chord's scale").accessibilityValue(name).accessibilityIdentifier("degree")
     }
 }

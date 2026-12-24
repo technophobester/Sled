@@ -249,7 +249,7 @@ struct Bar: View {
                 }
             })
         }
-        .frame(minHeight: 42, maxHeight: 54).clipShape(RoundedRectangle(cornerRadius: 12))
+        .frame(minHeight: 28, maxHeight: 54).clipShape(RoundedRectangle(cornerRadius: 12))
         .accessibilityElement().accessibilityLabel(name).accessibilityValue(say(box.value(p))).accessibilityIdentifier("bar\(p)")
         .accessibilityAdjustableAction { d in
             box.remember(); let k = step > 0 ? step : (range.upperBound - range.lowerBound) / 20
