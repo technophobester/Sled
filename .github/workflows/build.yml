@@ -19,8 +19,18 @@ jobs:
           which xcodegen || brew install xcodegen
           xcodegen
           ID=$(xcrun simctl list devices available | grep -m1 -E 'iPhone' | grep -oE '[0-9A-F-]{36}')
-          xcodebuild test -project Sled.xcodeproj -scheme Sled -destination "id=$ID" \
-            -resultBundlePath out/r.xcresult 2>&1 | tee build.log
+          xcodebuild build-for-testing -project Sled.xcodeproj -scheme Sled -destination "id=$ID" -derivedDataPath dd 2>&1 | tee build.log
+          xcrun simctl boot "$ID" || true
+          xcrun simctl bootstatus "$ID"
+          # A busy Mac sometimes kills the test tool before it starts. Only that is retried, never a failed check.
+          for try in 1 2 3; do
+            rm -rf out/r.xcresult
+            if xcodebuild test-without-building -project Sled.xcodeproj -scheme Sled -destination "id=$ID" -derivedDataPath dd \
+              -resultBundlePath out/r.xcresult 2>&1 | tee test.log; then ok=1; break; fi
+            grep -q "Test Case .* failed" test.log && break
+          done
+          cat test.log >> build.log
+          [ "${ok:-0}" = 1 ]
       - name: Collect results
         if: always()
         run: |

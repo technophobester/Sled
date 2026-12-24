@@ -1,15 +1,16 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 import XCTest
 
-@MainActor final class SledUITests: XCTestCase {
-    let app = XCUIApplication()
-    override func setUp() async throws { continueAfterFailure = true; await MainActor.run { app.launch() } }
+final class SledUITests: XCTestCase {
+    @MainActor lazy var app = XCUIApplication()
+    override func setUp() { super.setUp(); continueAfterFailure = true }
 
-    func shot(_ name: String) { let a = XCTAttachment(screenshot: app.screenshot()); a.name = name; a.lifetime = .keepAlways; add(a) }
-    func el(_ id: String) -> XCUIElement { app.descendants(matching: .any).matching(identifier: id).firstMatch }
-    func value(_ id: String) -> String { el(id).value as? String ?? "" }
+    @MainActor func shot(_ name: String) { let a = XCTAttachment(screenshot: app.screenshot()); a.name = name; a.lifetime = .keepAlways; add(a) }
+    @MainActor func el(_ id: String) -> XCUIElement { app.descendants(matching: .any).matching(identifier: id).firstMatch }
+    @MainActor func value(_ id: String) -> String { el(id).value as? String ?? "" }
 
-    func testWholeInstrument() throws {
+    @MainActor func testWholeInstrument() throws {
+        app.launch()
         XCTAssertTrue(el("play").waitForExistence(timeout: 20)); shot("1 start")
         el("track1").tap(); XCTAssertEqual(el("target").label, "Snare", "an ordinary button"); el("track0").tap()
         // steps
