@@ -21,11 +21,13 @@ struct MainScreen: View {
         .background(Color(.systemBackground))
         .tint(box.track.hue)
         .dynamicTypeSize(.large)
+        .alert(box.message ?? "", isPresented: Binding(get: { box.message != nil }, set: { if !$0 { box.message = nil } })) { Button("OK") {} }
     }
 }
 
 struct Header: View {
     @EnvironmentObject var box: Groovebox
+    @State private var songs = false
     var body: some View {
         HStack(spacing: 10) {
             Button { box.togglePlay() } label: {
@@ -37,10 +39,13 @@ struct Header: View {
                 Text("\(box.bpm)").font(.title3.weight(.semibold).monospacedDigit()).frame(width: 46).accessibilityIdentifier("tempo")
                 Button { box.tempo(1) } label: { Image(systemName: "plus").frame(width: 40, height: 44) }.accessibilityLabel("Faster")
             }.buttonRepeatBehavior(.enabled).background(Color(.secondarySystemBackground), in: Capsule())
-            Spacer()
+            Spacer(minLength: 0)
             Button("Undo") { box.undo() }.opacity(box.canUndo ? 1 : 0.4).disabled(!box.canUndo).frame(height: 44).padding(.horizontal, 16)
                 .background(Color(.secondarySystemBackground), in: Capsule()).accessibilityIdentifier("undo")
-        }.font(.body.weight(.semibold)).foregroundStyle(.primary)
+            Button { songs = true } label: { Image(systemName: "folder").frame(width: 48, height: 44).background(Color(.secondarySystemBackground), in: Capsule()) }
+                .accessibilityLabel("Songs").accessibilityIdentifier("songs")
+        }.sheet(isPresented: $songs) { SongsSheet() }
+        .font(.body.weight(.semibold)).foregroundStyle(.primary)
     }
 }
 
@@ -102,13 +107,13 @@ struct TargetBar: View {
 
 struct Controls: View {
     @EnvironmentObject var box: Groovebox
-    @State private var tab = 0
+    @State private var tab = 1
     @State private var view = 0
     var body: some View {
         let e = Int(box.value(P.engine)), pages = Engine.pages(e), names = Engine.controls(e)
         VStack(spacing: 8) {
             HStack(spacing: 6) {
-                ForEach(Array(["Sound", "Filter", "Track"].enumerated()), id: \.offset) { i, n in
+                ForEach(Array(["Ideas", "Sound", "Filter", "Track"].enumerated()), id: \.offset) { i, n in
                     Button { tab = i } label: {
                         Text(n).font(.subheadline.weight(.semibold)).frame(maxWidth: .infinity, minHeight: 36)
                             .background(tab == i ? box.track.hue.opacity(0.2) : .clear, in: Capsule()).foregroundStyle(tab == i ? box.track.hue : .secondary)
@@ -116,6 +121,8 @@ struct Controls: View {
                 }
             }
             if tab == 0 {
+                Ideas()
+            } else if tab == 1 {
                 HStack(spacing: 6) {
                     Button { box.browse(-1) } label: { Image(systemName: "chevron.left").frame(width: 44, height: 44) }.accessibilityLabel("Previous sound")
                     Menu {
@@ -134,7 +141,7 @@ struct Controls: View {
                     Picker("", selection: $view) { ForEach(pages.indices, id: \.self) { Text(pages[$0].id).tag($0) } }.pickerStyle(.segmented)
                 }
                 SurfaceView(items: pages[min(view, pages.count - 1)].items, names: names)
-            } else if tab == 1 {
+            } else if tab == 2 {
                 let f = Int(box.value(P.filter))
                 LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 6), count: 4), spacing: 6) {
                     ForEach(Engine.filters.indices, id: \.self) { i in
@@ -147,6 +154,7 @@ struct Controls: View {
                 Pad(x: P.cutoff, y: P.resonance, nx: "Cutoff", ny: "Resonance").opacity(f == 0 ? 0.35 : 1).allowsHitTesting(f != 0)
             } else {
                 VStack(spacing: 6) {
+                    if (box.selected == Groovebox.bass || box.selected == Groovebox.lead), let s = box.pins.min() { DegreeBar(step: s) }
                     Bar(p: P.note, name: "Pitch", range: 12...108, step: 1) { noteName($0) }
                     Bar(p: P.level, name: "Level", range: 0...1) { "\(Int($0 * 100))" }
                     Bar(p: P.pan, name: "Pan", range: -1...1) { abs($0) < 0.02 ? "Center" : ($0 < 0 ? "L" : "R") + "\(Int(abs($0) * 100))" }
@@ -256,7 +264,7 @@ struct BarRow: View {
         HStack(spacing: 6) {
             ForEach(0..<(box.length / 16), id: \.self) { i in
                 Button { box.page = i; box.pins = [] } label: {
-                    Text("Bar \(i + 1)").font(.system(size: 14, weight: .semibold)).lineLimit(1).frame(maxWidth: .infinity, minHeight: 34)
+                    Text(box.chord(bar: i)?.name ?? "Bar \(i + 1)").font(.system(size: 14, weight: .semibold)).lineLimit(1).minimumScaleFactor(0.7).frame(maxWidth: .infinity, minHeight: 34)
                         .background(i == box.page ? box.track.hue.opacity(0.22) : Color(.secondarySystemBackground), in: Capsule())
                         .overlay(Capsule().stroke(box.track.hue, lineWidth: box.playhead >= 0 && box.playhead / 16 == i ? 2 : 0))
                 }.accessibilityIdentifier("bar-page\(i)")

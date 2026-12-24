@@ -1,6 +1,6 @@
 # Sled
 
-Open-source groovebox for iPhone. Early days: 12 tracks, 64 steps, per-step sound changes, mute and solo, and 81 sound engines work. Samples, effects, song files and export do not exist yet.
+Open-source groovebox for iPhone. Early days: 12 tracks, 64 steps, per-step sound changes, mute and solo, and 81 sound engines work. Song saving, a drum groove map and chord progressions work, with the grooves and progressions loaded from a private file on the phone. Samples, effects and export do not exist yet.
 
 - `Core/` sound engine (C++), `App/` iPhone app (Swift), `Vendor/` other people's open-source code
 - Test the sound core on any computer: `./run-core-tests.sh`

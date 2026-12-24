@@ -49,6 +49,11 @@ void sled_render(SledCore*, float* left, float* right, uint32_t frames);  // aud
 int sled_step(const SledCore*);                            // step now playing, -1 when stopped
 uint64_t sled_hits(const SledCore*, int track);
 float sled_meter(SledCore*, int track);                    // recent peak; reading resets it
+
+// Blends the grooves around a point on a map. `count` grooves at x[i], y[i], each with 256 levels and
+// velocities (8 lanes of 32 steps). Exactly on a groove gives that groove. Writes 256 velocities, 0 = no hit.
+void sled_blend(const float* x, const float* y, const float* levels, const float* velocities, int count,
+                float at_x, float at_y, float busy, float* out);
 #ifdef __cplusplus
 }
 #endif
