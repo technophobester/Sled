@@ -5,5 +5,5 @@
 maps.json
 harmony.js
 build/
-*.xcodeproj/
+xcuserdata/
 .DS_Store

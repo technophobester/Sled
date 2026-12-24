@@ -19,6 +19,9 @@ jobs:
           which xcodegen || brew install xcodegen
           xcodegen
           ID=$(xcrun simctl list devices available | grep -m1 -E 'iPhone' | grep -oE '[0-9A-F-]{36}')
+          mkdir -p out && rm -rf out/Sled.xcodeproj && cp -R Sled.xcodeproj out/
+          # A real iPhone build, unsigned, to prove it compiles for the actual phone.
+          xcodebuild build -project Sled.xcodeproj -target Sled -sdk iphoneos -configuration Debug CODE_SIGNING_ALLOWED=NO SYMROOT="$PWD/phone" > phone.log 2>&1 && echo "PHONE BUILD OK $(lipo -archs phone/Debug-iphoneos/Sled.app/Sled)" > out/phone.txt || { grep error: phone.log | head -20 > out/phone.txt; exit 1; }
           xcodebuild build-for-testing -project Sled.xcodeproj -scheme Sled -destination "id=$ID" -derivedDataPath dd 2>&1 | tee build.log
           xcrun simctl boot "$ID" || true
           xcrun simctl bootstatus "$ID"
