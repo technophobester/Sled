@@ -5,8 +5,8 @@ concurrency: {group: build, cancel-in-progress: true}
 jobs:
   app:
     if: github.ref == 'refs/heads/main'
-    # Two kinds of free Mac: whichever GitHub has spare reports first.
-    strategy: {fail-fast: false, matrix: {mac: [macos-26-intel, macos-15-intel, macos-26]}}
+    # Standard Macs are free for public repos. If macos-26 is short, use macos-26-intel.
+    strategy: {fail-fast: false, matrix: {mac: [macos-26]}}
     runs-on: ${{ matrix.mac }}
     timeout-minutes: 40
     steps:
