@@ -1,0 +1,893 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03A229BBF2092B34D86408FF /* exciter.cc in Sources */ = {isa = PBXBuildFile; fileRef = FDB7171A6A1B99930ECE7CBF /* exciter.cc */; };
+		09231AF4B3FE361E84F3884B /* dx_units.cc in Sources */ = {isa = PBXBuildFile; fileRef = 881883E4A564F96994594058 /* dx_units.cc */; };
+		0A91047503D07162A7CB832E /* string.cc in Sources */ = {isa = PBXBuildFile; fileRef = 66FB617CCD724260C652E36C /* string.cc */; };
+		1844B632196FA60C73DC83F4 /* SledApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1310326EAD5C9980E294201 /* SledApp.swift */; };
+		1A1218EB364B78580A346EED /* string_voice.cc in Sources */ = {isa = PBXBuildFile; fileRef = EC9AFBF518BB28ABD3AF559D /* string_voice.cc */; };
+		1A125F7A10BF1A7A24CD1918 /* virtual_analog_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = C2F0696144851BAE42312CCA /* virtual_analog_engine.cc */; };
+		1F6B4700D6304E0A6108C8B8 /* multistage_envelope.cc in Sources */ = {isa = PBXBuildFile; fileRef = 6CF0F122BF69B6A0AE6FCE8A /* multistage_envelope.cc */; };
+		22E21A2B5B708DBC76FFE581 /* tube.cc in Sources */ = {isa = PBXBuildFile; fileRef = 6684AE3DF55BDA0C904EDFB1 /* tube.cc */; };
+		24338E06384155A2B2075445 /* bass_drum.cc in Sources */ = {isa = PBXBuildFile; fileRef = CE1E1DE62F56986DADFB0595 /* bass_drum.cc */; };
+		26B7203AC8F7C0F2BE9DF323 /* bass_drum_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = EBA0BB2910553C747737607D /* bass_drum_engine.cc */; };
+		2B3C4D247FBE8835C8D9D967 /* fm_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = D2D53DFA3E59E4DFD7E3C1AC /* fm_engine.cc */; };
+		2C152FE2B49A1F90CDB47C50 /* string_machine_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = CB1ED32805B5A8A66E6DDCB7 /* string_machine_engine.cc */; };
+		2DC7AF209523545C98378362 /* Touch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C4B8887D6C7C6452800980D /* Touch.swift */; };
+		2E8FA50F1B3A7BC5C9151EAB /* lpc_speech_synth_phonemes.cc in Sources */ = {isa = PBXBuildFile; fileRef = F2728FFB629FC891764B085C /* lpc_speech_synth_phonemes.cc */; };
+		303CD7CD1DABD2D7262BF2FD /* voice.cc in Sources */ = {isa = PBXBuildFile; fileRef = 068459B8F427357A02AC1B81 /* voice.cc */; };
+		32982A19D293313C826E3B00 /* hi_hat_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = 9F95028621DA853CBB0C81DC /* hi_hat_engine.cc */; };
+		329E2B1CCF2B1CB6807E510A /* chiptune_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = 03D79723A512B4EA2A9BE85D /* chiptune_engine.cc */; };
+		3B4E18A80054050C25BCDE12 /* atan.cc in Sources */ = {isa = PBXBuildFile; fileRef = 6A2E4E32410459F1FE947A4B /* atan.cc */; };
+		4023367F79A902098E1CA888 /* resources.cc in Sources */ = {isa = PBXBuildFile; fileRef = DF08CBD9EEE0474DAAA6F498 /* resources.cc */; };
+		40D12533C7BCDB0EB138E8A9 /* voice.cc in Sources */ = {isa = PBXBuildFile; fileRef = F74225198DE2E30BE3E40E76 /* voice.cc */; };
+		47F251966EB8AB830AC315A0 /* high_hat.cc in Sources */ = {isa = PBXBuildFile; fileRef = F362DCC9B56F06D81BFFC028 /* high_hat.cc */; };
+		48B1842CCED506CF08E4918D /* sam_speech_synth.cc in Sources */ = {isa = PBXBuildFile; fileRef = 1AFEDBCEC560D7B653F3BB59 /* sam_speech_synth.cc */; };
+		50E33D777ABC2AE438FD1B0C /* analog_oscillator.cc in Sources */ = {isa = PBXBuildFile; fileRef = B127F2E70F0910F5126FED3D /* analog_oscillator.cc */; };
+		560D022480638897DFEF6BBC /* ominous_voice.cc in Sources */ = {isa = PBXBuildFile; fileRef = 7B6BF130ECAFED923F3E06A4 /* ominous_voice.cc */; };
+		5A55E3A4684A3564EF913A3D /* snare_drum_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = 4C05C1A9EFEBDD2064B474E0 /* snare_drum_engine.cc */; };
+		5A928F9CAE41EFBC1BE7C051 /* particle_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = 4BE8DFB5D74ACC39E0D0547F /* particle_engine.cc */; };
+		5FC4E9E371BFF2A8FDEB7490 /* speech_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = 626CA1C0EAA2D31F82C67855 /* speech_engine.cc */; };
+		606795C49264D6D071524D71 /* grain_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = B6996A44DA852CD5D4CE041C /* grain_engine.cc */; };
+		637442083374965276F4CDA9 /* blend.cc in Sources */ = {isa = PBXBuildFile; fileRef = C50C1067ADBC9480ED95D940 /* blend.cc */; };
+		653B1CEBB3A4671FD4E3B578 /* PrivatePack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 178A7344D09519B7A13CCAFB /* PrivatePack.swift */; };
+		669655E3F7855ACEDD711901 /* Starter.json in Resources */ = {isa = PBXBuildFile; fileRef = CF879F4B4F068F6569C52947 /* Starter.json */; };
+		68636FE7714BB57B520D243B /* fm_drum.cc in Sources */ = {isa = PBXBuildFile; fileRef = 02EBCF5F596883A1610A47D5 /* fm_drum.cc */; };
+		6AB2DE2974CDA1DA8DB37B17 /* resources.cc in Sources */ = {isa = PBXBuildFile; fileRef = 9DAEC0410251DA16747467D4 /* resources.cc */; };
+		6DF632AEB886973C5EB19BCF /* part.cc in Sources */ = {isa = PBXBuildFile; fileRef = 6D2829D872414FBEB98BE104 /* part.cc */; };
+		7B351D73040F3E97C0537B49 /* Engines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94A00A50313EF990F275433C /* Engines.swift */; };
+		8204D1DFA2A07E754E26CC75 /* chord_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = 4CB687625AFA6D9516EF3EB9 /* chord_engine.cc */; };
+		85B01B3ACEAB3E047D999C25 /* lpc_speech_synth_words.cc in Sources */ = {isa = PBXBuildFile; fileRef = 89916EC90E1AB4C368C64853 /* lpc_speech_synth_words.cc */; };
+		889940C98B00A0E21EEA10CA /* resources.cc in Sources */ = {isa = PBXBuildFile; fileRef = 2DA8F4279EFF134753D98DA1 /* resources.cc */; };
+		8A45441A68C2980F8F46B5FD /* lpc_speech_synth.cc in Sources */ = {isa = PBXBuildFile; fileRef = D9B500599AF5129FB36E905B /* lpc_speech_synth.cc */; };
+		8DA4F4355C4A34F002B5ABE9 /* Groovebox.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFCB4C06D92E1D1B57F10A11 /* Groovebox.swift */; };
+		94C601CD5AF9E6CCF0738A1A /* virtual_analog_vcf_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = 15C6688B774A37BF5CC55F0B /* virtual_analog_vcf_engine.cc */; };
+		97A4DDEE3D92F68AF56B5F89 /* resonator.cc in Sources */ = {isa = PBXBuildFile; fileRef = CE50A907DD2541614CD7C649 /* resonator.cc */; };
+		9C0F025B4D541A45151B2231 /* waveshaping_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = A081A159C4378D5A27CA5105 /* waveshaping_engine.cc */; };
+		9CA76588A05551C2F21F0BE6 /* macro_oscillator.cc in Sources */ = {isa = PBXBuildFile; fileRef = 1B9C30B9B7268E6449DEF45E /* macro_oscillator.cc */; };
+		9FC310FBDDC85470E90BFC7A /* voice.cc in Sources */ = {isa = PBXBuildFile; fileRef = A2D7030F5AB31014A0153874 /* voice.cc */; };
+		9FE33B91F96DA5AF69FA334C /* string.cc in Sources */ = {isa = PBXBuildFile; fileRef = 2C47B3565086EB7DF2698C08 /* string.cc */; };
+		A3D4E80DA01787B3393D8FD6 /* sled.cc in Sources */ = {isa = PBXBuildFile; fileRef = 2FA2DE344B15EFA7A48E7A57 /* sled.cc */; };
+		A9B5463096216DA0CD74D496 /* noise_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = F539F1E73D5973EA451BF34C /* noise_engine.cc */; };
+		ACA1BE7D04DB68B8A7EF02C7 /* string.cc in Sources */ = {isa = PBXBuildFile; fileRef = B5D7CDD69FA9F5BC4F4A14C3 /* string.cc */; };
+		AE95F07C0CDFA90C46096468 /* random.cc in Sources */ = {isa = PBXBuildFile; fileRef = C0892E30A59EE7A9D9EE8940 /* random.cc */; };
+		B39A46561CE847DBE13BAB7F /* wavetable_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = 67442C6D5BFFCE478B7CA819 /* wavetable_engine.cc */; };
+		BACBC473EE04315D1EE22CB6 /* units.cc in Sources */ = {isa = PBXBuildFile; fileRef = CD25F89BE3399D2ED8A70F02 /* units.cc */; };
+		BBDF35E1759344558679719C /* modal_voice.cc in Sources */ = {isa = PBXBuildFile; fileRef = B0221C69A94950559881C267 /* modal_voice.cc */; };
+		C5CD642628588F6F3ED50A52 /* additive_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = F7AF5CED68D898CD7A1CE732 /* additive_engine.cc */; };
+		C8E175644D86AB0AF339D354 /* resources.cc in Sources */ = {isa = PBXBuildFile; fileRef = 0AA6F5831314746F26A51C86 /* resources.cc */; };
+		C93513B4A998FCF05337B97E /* swarm_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = 55DA5E7483A0754D9B457A93 /* swarm_engine.cc */; };
+		CCE242844A84E5472C22022C /* chord_bank.cc in Sources */ = {isa = PBXBuildFile; fileRef = 942DAE545398FC35B6AD94FC /* chord_bank.cc */; };
+		CD8CECE67778B2A64CD25125 /* Ideas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 617159E4BB99E0F2FBF30D79 /* Ideas.swift */; };
+		CE82E1A6FF9B701D42067342 /* SledUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9196EFBAAFE43A4117F00AA6 /* SledUITests.swift */; };
+		CFBAFB853F957D026C2D69F8 /* digital_oscillator.cc in Sources */ = {isa = PBXBuildFile; fileRef = DE22CB35EEE8B90D9B0154E9 /* digital_oscillator.cc */; };
+		D46CAE3ADC43C9C4F54507EF /* string_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = E5B4EB4277599F750910FB28 /* string_engine.cc */; };
+		D57CE05F8F15E643F8385EBA /* modal_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = 1DC0AB776039157B5C6783C9 /* modal_engine.cc */; };
+		DD5D164F5447132AAD2C121A /* algorithms.cc in Sources */ = {isa = PBXBuildFile; fileRef = E3312D944E17BF5E2E3FC7EC /* algorithms.cc */; };
+		E3EB151E237952D197A9F71F /* snare_drum.cc in Sources */ = {isa = PBXBuildFile; fileRef = 8842BBDA1A3EAB7D85617ABF /* snare_drum.cc */; };
+		E767E09424BA915B3AEE0384 /* resonator.cc in Sources */ = {isa = PBXBuildFile; fileRef = BC690F77CC34AA3AC9A0B052 /* resonator.cc */; };
+		E8D4438E7D174D7D0664DA42 /* naive_speech_synth.cc in Sources */ = {isa = PBXBuildFile; fileRef = 04E4B44F2EAC262B52406276 /* naive_speech_synth.cc */; };
+		EC317400ED0C73DBBA3C1C00 /* fm_voice.cc in Sources */ = {isa = PBXBuildFile; fileRef = 97FD9CB709E0A6FD0A7F94B4 /* fm_voice.cc */; };
+		EF0089ECABD0F5A90B319407 /* part.cc in Sources */ = {isa = PBXBuildFile; fileRef = 0B48E2011A3DBCE416BBC87C /* part.cc */; };
+		F30B32433A12CFB5C6CEB3B7 /* resonator.cc in Sources */ = {isa = PBXBuildFile; fileRef = 8B6DD13D82E4982C6E7C0189 /* resonator.cc */; };
+		F498551D18B6B4747254BAA2 /* phase_distortion_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = E6067A90DAFEA49A9E3A04A2 /* phase_distortion_engine.cc */; };
+		F83968964B4BF27E7F789A51 /* six_op_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = A231697B7EE9758C6B723741 /* six_op_engine.cc */; };
+		F83F4CB4D6FB1692DAB01B00 /* lpc_speech_synth_controller.cc in Sources */ = {isa = PBXBuildFile; fileRef = F23A0A7AE2A8C21EDD662F6A /* lpc_speech_synth_controller.cc */; };
+		FA0243A9881E72468A4CD4E8 /* wave_terrain_engine.cc in Sources */ = {isa = PBXBuildFile; fileRef = 8FFC7D65456AF0EE1DEA25A3 /* wave_terrain_engine.cc */; };
+		FE55D0180DCED45DE6177217 /* resources.cc in Sources */ = {isa = PBXBuildFile; fileRef = 0555C0B2BA068901D899BD66 /* resources.cc */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3BBCF6EF5DE87EBBED3EF9F6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9721DCD40AF1D20521A6F55C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 496CC83269260ADB0CFF59A0;
+			remoteInfo = Sled;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		02EBCF5F596883A1610A47D5 /* fm_drum.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = fm_drum.cc; sourceTree = "<group>"; };
+		03D79723A512B4EA2A9BE85D /* chiptune_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = chiptune_engine.cc; sourceTree = "<group>"; };
+		04E4B44F2EAC262B52406276 /* naive_speech_synth.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = naive_speech_synth.cc; sourceTree = "<group>"; };
+		0555C0B2BA068901D899BD66 /* resources.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = resources.cc; sourceTree = "<group>"; };
+		068459B8F427357A02AC1B81 /* voice.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = voice.cc; sourceTree = "<group>"; };
+		0AA6F5831314746F26A51C86 /* resources.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = resources.cc; sourceTree = "<group>"; };
+		0B48E2011A3DBCE416BBC87C /* part.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = part.cc; sourceTree = "<group>"; };
+		15C6688B774A37BF5CC55F0B /* virtual_analog_vcf_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = virtual_analog_vcf_engine.cc; sourceTree = "<group>"; };
+		178A7344D09519B7A13CCAFB /* PrivatePack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivatePack.swift; sourceTree = "<group>"; };
+		1AFEDBCEC560D7B653F3BB59 /* sam_speech_synth.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = sam_speech_synth.cc; sourceTree = "<group>"; };
+		1B9C30B9B7268E6449DEF45E /* macro_oscillator.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = macro_oscillator.cc; sourceTree = "<group>"; };
+		1DC0AB776039157B5C6783C9 /* modal_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = modal_engine.cc; sourceTree = "<group>"; };
+		2C47B3565086EB7DF2698C08 /* string.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = string.cc; sourceTree = "<group>"; };
+		2DA8F4279EFF134753D98DA1 /* resources.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = resources.cc; sourceTree = "<group>"; };
+		2FA2DE344B15EFA7A48E7A57 /* sled.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = sled.cc; sourceTree = "<group>"; };
+		41AE380130EC91CF11802913 /* voice.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = voice.h; sourceTree = "<group>"; };
+		4577003A0044C5CD4845DC1A /* sled.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = sled.h; sourceTree = "<group>"; };
+		4BE8DFB5D74ACC39E0D0547F /* particle_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = particle_engine.cc; sourceTree = "<group>"; };
+		4C05C1A9EFEBDD2064B474E0 /* snare_drum_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = snare_drum_engine.cc; sourceTree = "<group>"; };
+		4CB687625AFA6D9516EF3EB9 /* chord_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = chord_engine.cc; sourceTree = "<group>"; };
+		55DA5E7483A0754D9B457A93 /* swarm_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = swarm_engine.cc; sourceTree = "<group>"; };
+		617159E4BB99E0F2FBF30D79 /* Ideas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ideas.swift; sourceTree = "<group>"; };
+		626CA1C0EAA2D31F82C67855 /* speech_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = speech_engine.cc; sourceTree = "<group>"; };
+		6684AE3DF55BDA0C904EDFB1 /* tube.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = tube.cc; sourceTree = "<group>"; };
+		66FB617CCD724260C652E36C /* string.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = string.cc; sourceTree = "<group>"; };
+		67442C6D5BFFCE478B7CA819 /* wavetable_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = wavetable_engine.cc; sourceTree = "<group>"; };
+		6A2E4E32410459F1FE947A4B /* atan.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = atan.cc; sourceTree = "<group>"; };
+		6CF0F122BF69B6A0AE6FCE8A /* multistage_envelope.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = multistage_envelope.cc; sourceTree = "<group>"; };
+		6D2829D872414FBEB98BE104 /* part.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = part.cc; sourceTree = "<group>"; };
+		7B6BF130ECAFED923F3E06A4 /* ominous_voice.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ominous_voice.cc; sourceTree = "<group>"; };
+		7C4B8887D6C7C6452800980D /* Touch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Touch.swift; sourceTree = "<group>"; };
+		7FCA7F2E1EBE5D4C66849F0C /* Sled.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Sled.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		881883E4A564F96994594058 /* dx_units.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = dx_units.cc; sourceTree = "<group>"; };
+		8842BBDA1A3EAB7D85617ABF /* snare_drum.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = snare_drum.cc; sourceTree = "<group>"; };
+		89916EC90E1AB4C368C64853 /* lpc_speech_synth_words.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = lpc_speech_synth_words.cc; sourceTree = "<group>"; };
+		8B6DD13D82E4982C6E7C0189 /* resonator.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = resonator.cc; sourceTree = "<group>"; };
+		8FFC7D65456AF0EE1DEA25A3 /* wave_terrain_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = wave_terrain_engine.cc; sourceTree = "<group>"; };
+		9196EFBAAFE43A4117F00AA6 /* SledUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SledUITests.swift; sourceTree = "<group>"; };
+		942DAE545398FC35B6AD94FC /* chord_bank.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = chord_bank.cc; sourceTree = "<group>"; };
+		94A00A50313EF990F275433C /* Engines.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Engines.swift; sourceTree = "<group>"; };
+		97FD9CB709E0A6FD0A7F94B4 /* fm_voice.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = fm_voice.cc; sourceTree = "<group>"; };
+		9DAEC0410251DA16747467D4 /* resources.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = resources.cc; sourceTree = "<group>"; };
+		9F95028621DA853CBB0C81DC /* hi_hat_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = hi_hat_engine.cc; sourceTree = "<group>"; };
+		A081A159C4378D5A27CA5105 /* waveshaping_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = waveshaping_engine.cc; sourceTree = "<group>"; };
+		A231697B7EE9758C6B723741 /* six_op_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = six_op_engine.cc; sourceTree = "<group>"; };
+		A2D7030F5AB31014A0153874 /* voice.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = voice.cc; sourceTree = "<group>"; };
+		B0221C69A94950559881C267 /* modal_voice.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = modal_voice.cc; sourceTree = "<group>"; };
+		B127F2E70F0910F5126FED3D /* analog_oscillator.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = analog_oscillator.cc; sourceTree = "<group>"; };
+		B5D7CDD69FA9F5BC4F4A14C3 /* string.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = string.cc; sourceTree = "<group>"; };
+		B6996A44DA852CD5D4CE041C /* grain_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = grain_engine.cc; sourceTree = "<group>"; };
+		BC690F77CC34AA3AC9A0B052 /* resonator.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = resonator.cc; sourceTree = "<group>"; };
+		C0892E30A59EE7A9D9EE8940 /* random.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = random.cc; sourceTree = "<group>"; };
+		C2F01CBE7C7E5B011DCDEB9B /* prefix.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = prefix.h; sourceTree = "<group>"; };
+		C2F0696144851BAE42312CCA /* virtual_analog_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = virtual_analog_engine.cc; sourceTree = "<group>"; };
+		C50C1067ADBC9480ED95D940 /* blend.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = blend.cc; sourceTree = "<group>"; };
+		CB1ED32805B5A8A66E6DDCB7 /* string_machine_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = string_machine_engine.cc; sourceTree = "<group>"; };
+		CD25F89BE3399D2ED8A70F02 /* units.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = units.cc; sourceTree = "<group>"; };
+		CE1E1DE62F56986DADFB0595 /* bass_drum.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = bass_drum.cc; sourceTree = "<group>"; };
+		CE50A907DD2541614CD7C649 /* resonator.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = resonator.cc; sourceTree = "<group>"; };
+		CF879F4B4F068F6569C52947 /* Starter.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Starter.json; sourceTree = "<group>"; };
+		D1310326EAD5C9980E294201 /* SledApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SledApp.swift; sourceTree = "<group>"; };
+		D2D53DFA3E59E4DFD7E3C1AC /* fm_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = fm_engine.cc; sourceTree = "<group>"; };
+		D5E505550D08BAD78E3F1B3B /* SledUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SledUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D9B500599AF5129FB36E905B /* lpc_speech_synth.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = lpc_speech_synth.cc; sourceTree = "<group>"; };
+		DE22CB35EEE8B90D9B0154E9 /* digital_oscillator.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = digital_oscillator.cc; sourceTree = "<group>"; };
+		DF08CBD9EEE0474DAAA6F498 /* resources.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = resources.cc; sourceTree = "<group>"; };
+		E3312D944E17BF5E2E3FC7EC /* algorithms.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = algorithms.cc; sourceTree = "<group>"; };
+		E5B4EB4277599F750910FB28 /* string_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = string_engine.cc; sourceTree = "<group>"; };
+		E6067A90DAFEA49A9E3A04A2 /* phase_distortion_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = phase_distortion_engine.cc; sourceTree = "<group>"; };
+		EBA0BB2910553C747737607D /* bass_drum_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = bass_drum_engine.cc; sourceTree = "<group>"; };
+		EC9AFBF518BB28ABD3AF559D /* string_voice.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = string_voice.cc; sourceTree = "<group>"; };
+		F23A0A7AE2A8C21EDD662F6A /* lpc_speech_synth_controller.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = lpc_speech_synth_controller.cc; sourceTree = "<group>"; };
+		F2728FFB629FC891764B085C /* lpc_speech_synth_phonemes.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = lpc_speech_synth_phonemes.cc; sourceTree = "<group>"; };
+		F362DCC9B56F06D81BFFC028 /* high_hat.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = high_hat.cc; sourceTree = "<group>"; };
+		F539F1E73D5973EA451BF34C /* noise_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = noise_engine.cc; sourceTree = "<group>"; };
+		F74225198DE2E30BE3E40E76 /* voice.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = voice.cc; sourceTree = "<group>"; };
+		F7AF5CED68D898CD7A1CE732 /* additive_engine.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = additive_engine.cc; sourceTree = "<group>"; };
+		F9185E261B5AF0860D8FF8F8 /* Sled-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Sled-Bridging-Header.h"; sourceTree = "<group>"; };
+		FDB7171A6A1B99930ECE7CBF /* exciter.cc */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = exciter.cc; sourceTree = "<group>"; };
+		FFCB4C06D92E1D1B57F10A11 /* Groovebox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Groovebox.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		073AB0B4861C60BEFF2F6EAB /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				C50C1067ADBC9480ED95D940 /* blend.cc */,
+				C2F01CBE7C7E5B011DCDEB9B /* prefix.h */,
+				2FA2DE344B15EFA7A48E7A57 /* sled.cc */,
+				4577003A0044C5CD4845DC1A /* sled.h */,
+				A2D7030F5AB31014A0153874 /* voice.cc */,
+				41AE380130EC91CF11802913 /* voice.h */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		088FDB6D083F018258DCFC41 /* plaits */ = {
+			isa = PBXGroup;
+			children = (
+				2DA8F4279EFF134753D98DA1 /* resources.cc */,
+				E773A0113DAAB42C11457A45 /* dsp */,
+			);
+			path = plaits;
+			sourceTree = "<group>";
+		};
+		09858C8D86732394ADDE119F /* physical_modelling */ = {
+			isa = PBXGroup;
+			children = (
+				B0221C69A94950559881C267 /* modal_voice.cc */,
+				8B6DD13D82E4982C6E7C0189 /* resonator.cc */,
+				EC9AFBF518BB28ABD3AF559D /* string_voice.cc */,
+				66FB617CCD724260C652E36C /* string.cc */,
+			);
+			path = physical_modelling;
+			sourceTree = "<group>";
+		};
+		0FC6D7E72DDD02E59E3380C7 /* engine2 */ = {
+			isa = PBXGroup;
+			children = (
+				03D79723A512B4EA2A9BE85D /* chiptune_engine.cc */,
+				E6067A90DAFEA49A9E3A04A2 /* phase_distortion_engine.cc */,
+				A231697B7EE9758C6B723741 /* six_op_engine.cc */,
+				CB1ED32805B5A8A66E6DDCB7 /* string_machine_engine.cc */,
+				15C6688B774A37BF5CC55F0B /* virtual_analog_vcf_engine.cc */,
+				8FFC7D65456AF0EE1DEA25A3 /* wave_terrain_engine.cc */,
+			);
+			path = engine2;
+			sourceTree = "<group>";
+		};
+		118C1AED2357CFAF7BE0A620 = {
+			isa = PBXGroup;
+			children = (
+				ADC54207A82D17144D639BB9 /* App */,
+				073AB0B4861C60BEFF2F6EAB /* Core */,
+				9B0B037508A39436F257E297 /* mutable */,
+				B565D20358A888C0CABEF9FD /* Tests */,
+				81A89B4C3CF8E3AB1FBA0BFA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1799FC39E823B4004F97C884 /* braids */ = {
+			isa = PBXGroup;
+			children = (
+				B127F2E70F0910F5126FED3D /* analog_oscillator.cc */,
+				DE22CB35EEE8B90D9B0154E9 /* digital_oscillator.cc */,
+				1B9C30B9B7268E6449DEF45E /* macro_oscillator.cc */,
+				DF08CBD9EEE0474DAAA6F498 /* resources.cc */,
+			);
+			path = braids;
+			sourceTree = "<group>";
+		};
+		243FB07B48BD4DF2CC7707CF /* dsp */ = {
+			isa = PBXGroup;
+			children = (
+				97FD9CB709E0A6FD0A7F94B4 /* fm_voice.cc */,
+				0B48E2011A3DBCE416BBC87C /* part.cc */,
+				CE50A907DD2541614CD7C649 /* resonator.cc */,
+				2C47B3565086EB7DF2698C08 /* string.cc */,
+			);
+			path = dsp;
+			sourceTree = "<group>";
+		};
+		25624B9EE700B8B33510D48F /* drums */ = {
+			isa = PBXGroup;
+			children = (
+				CE1E1DE62F56986DADFB0595 /* bass_drum.cc */,
+				02EBCF5F596883A1610A47D5 /* fm_drum.cc */,
+				F362DCC9B56F06D81BFFC028 /* high_hat.cc */,
+				8842BBDA1A3EAB7D85617ABF /* snare_drum.cc */,
+			);
+			path = drums;
+			sourceTree = "<group>";
+		};
+		5895F9CDB1B3C0730783700D /* stmlib */ = {
+			isa = PBXGroup;
+			children = (
+				DDEFFC5CD0A2C43CA81B88C6 /* dsp */,
+				F6747A8C91862EB4BCFDACA3 /* utils */,
+			);
+			path = stmlib;
+			sourceTree = "<group>";
+		};
+		76B5A291014F8163986FF8D7 /* fm */ = {
+			isa = PBXGroup;
+			children = (
+				E3312D944E17BF5E2E3FC7EC /* algorithms.cc */,
+				881883E4A564F96994594058 /* dx_units.cc */,
+			);
+			path = fm;
+			sourceTree = "<group>";
+		};
+		81A89B4C3CF8E3AB1FBA0BFA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7FCA7F2E1EBE5D4C66849F0C /* Sled.app */,
+				D5E505550D08BAD78E3F1B3B /* SledUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8985D1DADE83BDE4DA8FAAF1 /* elements */ = {
+			isa = PBXGroup;
+			children = (
+				0AA6F5831314746F26A51C86 /* resources.cc */,
+				CDB1F6A227120BE328CD861F /* dsp */,
+			);
+			path = elements;
+			sourceTree = "<group>";
+		};
+		9B0B037508A39436F257E297 /* mutable */ = {
+			isa = PBXGroup;
+			children = (
+				1799FC39E823B4004F97C884 /* braids */,
+				8985D1DADE83BDE4DA8FAAF1 /* elements */,
+				C228B9145FEEEB0E6DD5BFDF /* peaks */,
+				088FDB6D083F018258DCFC41 /* plaits */,
+				C4267F9B92FE46313A8283B7 /* rings */,
+				5895F9CDB1B3C0730783700D /* stmlib */,
+			);
+			name = mutable;
+			path = Vendor/mutable;
+			sourceTree = "<group>";
+		};
+		ADC54207A82D17144D639BB9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				94A00A50313EF990F275433C /* Engines.swift */,
+				FFCB4C06D92E1D1B57F10A11 /* Groovebox.swift */,
+				617159E4BB99E0F2FBF30D79 /* Ideas.swift */,
+				178A7344D09519B7A13CCAFB /* PrivatePack.swift */,
+				F9185E261B5AF0860D8FF8F8 /* Sled-Bridging-Header.h */,
+				D1310326EAD5C9980E294201 /* SledApp.swift */,
+				CF879F4B4F068F6569C52947 /* Starter.json */,
+				7C4B8887D6C7C6452800980D /* Touch.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B565D20358A888C0CABEF9FD /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				9196EFBAAFE43A4117F00AA6 /* SledUITests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		C04A5F48EDF0EDEE87E88781 /* engine */ = {
+			isa = PBXGroup;
+			children = (
+				F7AF5CED68D898CD7A1CE732 /* additive_engine.cc */,
+				EBA0BB2910553C747737607D /* bass_drum_engine.cc */,
+				4CB687625AFA6D9516EF3EB9 /* chord_engine.cc */,
+				D2D53DFA3E59E4DFD7E3C1AC /* fm_engine.cc */,
+				B6996A44DA852CD5D4CE041C /* grain_engine.cc */,
+				9F95028621DA853CBB0C81DC /* hi_hat_engine.cc */,
+				1DC0AB776039157B5C6783C9 /* modal_engine.cc */,
+				F539F1E73D5973EA451BF34C /* noise_engine.cc */,
+				4BE8DFB5D74ACC39E0D0547F /* particle_engine.cc */,
+				4C05C1A9EFEBDD2064B474E0 /* snare_drum_engine.cc */,
+				626CA1C0EAA2D31F82C67855 /* speech_engine.cc */,
+				E5B4EB4277599F750910FB28 /* string_engine.cc */,
+				55DA5E7483A0754D9B457A93 /* swarm_engine.cc */,
+				C2F0696144851BAE42312CCA /* virtual_analog_engine.cc */,
+				A081A159C4378D5A27CA5105 /* waveshaping_engine.cc */,
+				67442C6D5BFFCE478B7CA819 /* wavetable_engine.cc */,
+			);
+			path = engine;
+			sourceTree = "<group>";
+		};
+		C228B9145FEEEB0E6DD5BFDF /* peaks */ = {
+			isa = PBXGroup;
+			children = (
+				9DAEC0410251DA16747467D4 /* resources.cc */,
+				25624B9EE700B8B33510D48F /* drums */,
+			);
+			path = peaks;
+			sourceTree = "<group>";
+		};
+		C26B8B7F63AC90796B5BD7D0 /* speech */ = {
+			isa = PBXGroup;
+			children = (
+				F23A0A7AE2A8C21EDD662F6A /* lpc_speech_synth_controller.cc */,
+				F2728FFB629FC891764B085C /* lpc_speech_synth_phonemes.cc */,
+				89916EC90E1AB4C368C64853 /* lpc_speech_synth_words.cc */,
+				D9B500599AF5129FB36E905B /* lpc_speech_synth.cc */,
+				04E4B44F2EAC262B52406276 /* naive_speech_synth.cc */,
+				1AFEDBCEC560D7B653F3BB59 /* sam_speech_synth.cc */,
+			);
+			path = speech;
+			sourceTree = "<group>";
+		};
+		C4267F9B92FE46313A8283B7 /* rings */ = {
+			isa = PBXGroup;
+			children = (
+				0555C0B2BA068901D899BD66 /* resources.cc */,
+				243FB07B48BD4DF2CC7707CF /* dsp */,
+			);
+			path = rings;
+			sourceTree = "<group>";
+		};
+		CDB1F6A227120BE328CD861F /* dsp */ = {
+			isa = PBXGroup;
+			children = (
+				FDB7171A6A1B99930ECE7CBF /* exciter.cc */,
+				6CF0F122BF69B6A0AE6FCE8A /* multistage_envelope.cc */,
+				7B6BF130ECAFED923F3E06A4 /* ominous_voice.cc */,
+				6D2829D872414FBEB98BE104 /* part.cc */,
+				BC690F77CC34AA3AC9A0B052 /* resonator.cc */,
+				B5D7CDD69FA9F5BC4F4A14C3 /* string.cc */,
+				6684AE3DF55BDA0C904EDFB1 /* tube.cc */,
+				068459B8F427357A02AC1B81 /* voice.cc */,
+			);
+			path = dsp;
+			sourceTree = "<group>";
+		};
+		CF5889C47B983599A319E35A /* chords */ = {
+			isa = PBXGroup;
+			children = (
+				942DAE545398FC35B6AD94FC /* chord_bank.cc */,
+			);
+			path = chords;
+			sourceTree = "<group>";
+		};
+		DDEFFC5CD0A2C43CA81B88C6 /* dsp */ = {
+			isa = PBXGroup;
+			children = (
+				6A2E4E32410459F1FE947A4B /* atan.cc */,
+				CD25F89BE3399D2ED8A70F02 /* units.cc */,
+			);
+			path = dsp;
+			sourceTree = "<group>";
+		};
+		E773A0113DAAB42C11457A45 /* dsp */ = {
+			isa = PBXGroup;
+			children = (
+				F74225198DE2E30BE3E40E76 /* voice.cc */,
+				CF5889C47B983599A319E35A /* chords */,
+				C04A5F48EDF0EDEE87E88781 /* engine */,
+				0FC6D7E72DDD02E59E3380C7 /* engine2 */,
+				76B5A291014F8163986FF8D7 /* fm */,
+				09858C8D86732394ADDE119F /* physical_modelling */,
+				C26B8B7F63AC90796B5BD7D0 /* speech */,
+			);
+			path = dsp;
+			sourceTree = "<group>";
+		};
+		F6747A8C91862EB4BCFDACA3 /* utils */ = {
+			isa = PBXGroup;
+			children = (
+				C0892E30A59EE7A9D9EE8940 /* random.cc */,
+			);
+			path = utils;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		496CC83269260ADB0CFF59A0 /* Sled */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A6416B1C4A64C07365FB3E6 /* Build configuration list for PBXNativeTarget "Sled" */;
+			buildPhases = (
+				0E01A45643C4AFA5DB758D0C /* Sources */,
+				0813C27A28B6A93EE08BB96D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Sled;
+			packageProductDependencies = (
+			);
+			productName = Sled;
+			productReference = 7FCA7F2E1EBE5D4C66849F0C /* Sled.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6D711A52FF94FFA3EBFD06D0 /* SledUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4B944B1764DAFD19633A9A96 /* Build configuration list for PBXNativeTarget "SledUITests" */;
+			buildPhases = (
+				F1E6FC736154A799D3700950 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7B8B4F76088FC2E51C043800 /* PBXTargetDependency */,
+			);
+			name = SledUITests;
+			packageProductDependencies = (
+			);
+			productName = SledUITests;
+			productReference = D5E505550D08BAD78E3F1B3B /* SledUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9721DCD40AF1D20521A6F55C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					496CC83269260ADB0CFF59A0 = {
+						ProvisioningStyle = Automatic;
+					};
+					6D711A52FF94FFA3EBFD06D0 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 496CC83269260ADB0CFF59A0;
+					};
+				};
+			};
+			buildConfigurationList = 7E24F3B68D28C9B9ACADB4EA /* Build configuration list for PBXProject "Sled" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 118C1AED2357CFAF7BE0A620;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 81A89B4C3CF8E3AB1FBA0BFA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				496CC83269260ADB0CFF59A0 /* Sled */,
+				6D711A52FF94FFA3EBFD06D0 /* SledUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0813C27A28B6A93EE08BB96D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				669655E3F7855ACEDD711901 /* Starter.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0E01A45643C4AFA5DB758D0C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7B351D73040F3E97C0537B49 /* Engines.swift in Sources */,
+				8DA4F4355C4A34F002B5ABE9 /* Groovebox.swift in Sources */,
+				CD8CECE67778B2A64CD25125 /* Ideas.swift in Sources */,
+				653B1CEBB3A4671FD4E3B578 /* PrivatePack.swift in Sources */,
+				1844B632196FA60C73DC83F4 /* SledApp.swift in Sources */,
+				2DC7AF209523545C98378362 /* Touch.swift in Sources */,
+				C5CD642628588F6F3ED50A52 /* additive_engine.cc in Sources */,
+				DD5D164F5447132AAD2C121A /* algorithms.cc in Sources */,
+				50E33D777ABC2AE438FD1B0C /* analog_oscillator.cc in Sources */,
+				3B4E18A80054050C25BCDE12 /* atan.cc in Sources */,
+				24338E06384155A2B2075445 /* bass_drum.cc in Sources */,
+				26B7203AC8F7C0F2BE9DF323 /* bass_drum_engine.cc in Sources */,
+				637442083374965276F4CDA9 /* blend.cc in Sources */,
+				329E2B1CCF2B1CB6807E510A /* chiptune_engine.cc in Sources */,
+				CCE242844A84E5472C22022C /* chord_bank.cc in Sources */,
+				8204D1DFA2A07E754E26CC75 /* chord_engine.cc in Sources */,
+				CFBAFB853F957D026C2D69F8 /* digital_oscillator.cc in Sources */,
+				09231AF4B3FE361E84F3884B /* dx_units.cc in Sources */,
+				03A229BBF2092B34D86408FF /* exciter.cc in Sources */,
+				68636FE7714BB57B520D243B /* fm_drum.cc in Sources */,
+				2B3C4D247FBE8835C8D9D967 /* fm_engine.cc in Sources */,
+				EC317400ED0C73DBBA3C1C00 /* fm_voice.cc in Sources */,
+				606795C49264D6D071524D71 /* grain_engine.cc in Sources */,
+				32982A19D293313C826E3B00 /* hi_hat_engine.cc in Sources */,
+				47F251966EB8AB830AC315A0 /* high_hat.cc in Sources */,
+				8A45441A68C2980F8F46B5FD /* lpc_speech_synth.cc in Sources */,
+				F83F4CB4D6FB1692DAB01B00 /* lpc_speech_synth_controller.cc in Sources */,
+				2E8FA50F1B3A7BC5C9151EAB /* lpc_speech_synth_phonemes.cc in Sources */,
+				85B01B3ACEAB3E047D999C25 /* lpc_speech_synth_words.cc in Sources */,
+				9CA76588A05551C2F21F0BE6 /* macro_oscillator.cc in Sources */,
+				D57CE05F8F15E643F8385EBA /* modal_engine.cc in Sources */,
+				BBDF35E1759344558679719C /* modal_voice.cc in Sources */,
+				1F6B4700D6304E0A6108C8B8 /* multistage_envelope.cc in Sources */,
+				E8D4438E7D174D7D0664DA42 /* naive_speech_synth.cc in Sources */,
+				A9B5463096216DA0CD74D496 /* noise_engine.cc in Sources */,
+				560D022480638897DFEF6BBC /* ominous_voice.cc in Sources */,
+				6DF632AEB886973C5EB19BCF /* part.cc in Sources */,
+				EF0089ECABD0F5A90B319407 /* part.cc in Sources */,
+				5A928F9CAE41EFBC1BE7C051 /* particle_engine.cc in Sources */,
+				F498551D18B6B4747254BAA2 /* phase_distortion_engine.cc in Sources */,
+				AE95F07C0CDFA90C46096468 /* random.cc in Sources */,
+				F30B32433A12CFB5C6CEB3B7 /* resonator.cc in Sources */,
+				E767E09424BA915B3AEE0384 /* resonator.cc in Sources */,
+				97A4DDEE3D92F68AF56B5F89 /* resonator.cc in Sources */,
+				4023367F79A902098E1CA888 /* resources.cc in Sources */,
+				6AB2DE2974CDA1DA8DB37B17 /* resources.cc in Sources */,
+				889940C98B00A0E21EEA10CA /* resources.cc in Sources */,
+				C8E175644D86AB0AF339D354 /* resources.cc in Sources */,
+				FE55D0180DCED45DE6177217 /* resources.cc in Sources */,
+				48B1842CCED506CF08E4918D /* sam_speech_synth.cc in Sources */,
+				F83968964B4BF27E7F789A51 /* six_op_engine.cc in Sources */,
+				A3D4E80DA01787B3393D8FD6 /* sled.cc in Sources */,
+				E3EB151E237952D197A9F71F /* snare_drum.cc in Sources */,
+				5A55E3A4684A3564EF913A3D /* snare_drum_engine.cc in Sources */,
+				5FC4E9E371BFF2A8FDEB7490 /* speech_engine.cc in Sources */,
+				0A91047503D07162A7CB832E /* string.cc in Sources */,
+				ACA1BE7D04DB68B8A7EF02C7 /* string.cc in Sources */,
+				9FE33B91F96DA5AF69FA334C /* string.cc in Sources */,
+				D46CAE3ADC43C9C4F54507EF /* string_engine.cc in Sources */,
+				2C152FE2B49A1F90CDB47C50 /* string_machine_engine.cc in Sources */,
+				1A1218EB364B78580A346EED /* string_voice.cc in Sources */,
+				C93513B4A998FCF05337B97E /* swarm_engine.cc in Sources */,
+				22E21A2B5B708DBC76FFE581 /* tube.cc in Sources */,
+				BACBC473EE04315D1EE22CB6 /* units.cc in Sources */,
+				1A125F7A10BF1A7A24CD1918 /* virtual_analog_engine.cc in Sources */,
+				94C601CD5AF9E6CCF0738A1A /* virtual_analog_vcf_engine.cc in Sources */,
+				9FC310FBDDC85470E90BFC7A /* voice.cc in Sources */,
+				40D12533C7BCDB0EB138E8A9 /* voice.cc in Sources */,
+				303CD7CD1DABD2D7262BF2FD /* voice.cc in Sources */,
+				FA0243A9881E72468A4CD4E8 /* wave_terrain_engine.cc in Sources */,
+				9C0F025B4D541A45151B2231 /* waveshaping_engine.cc in Sources */,
+				B39A46561CE847DBE13BAB7F /* wavetable_engine.cc in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F1E6FC736154A799D3700950 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE82E1A6FF9B701D42067342 /* SledUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7B8B4F76088FC2E51C043800 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 496CC83269260ADB0CFF59A0 /* Sled */;
+			targetProxy = 3BBCF6EF5DE87EBBED3EF9F6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		458133B0DEA19804301A2D27 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREFIX_HEADER = Core/prefix.h;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"TEST=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_INHIBIT_ALL_WARNINGS = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/Core",
+					"$(SRCROOT)/Vendor/mutable",
+					"$(SRCROOT)/Vendor/surge",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				USE_HEADERMAP = NO;
+			};
+			name = Debug;
+		};
+		683EBA443FB898FD6C4507B0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREFIX_HEADER = Core/prefix.h;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"TEST=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_INHIBIT_ALL_WARNINGS = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/Core",
+					"$(SRCROOT)/Vendor/mutable",
+					"$(SRCROOT)/Vendor/surge",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				USE_HEADERMAP = NO;
+			};
+			name = Release;
+		};
+		68EE7CCF8A24A0050F0BFCC5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.technophobester.sled;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "App/Sled-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		937AC572144FDCB14CB14AE7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.technophobester.SledUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Sled;
+			};
+			name = Release;
+		};
+		C57A5973CAF5DAD1E3AC49D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.technophobester.SledUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Sled;
+			};
+			name = Debug;
+		};
+		D861EAF705709870BCE1D289 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.technophobester.sled;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "App/Sled-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A6416B1C4A64C07365FB3E6 /* Build configuration list for PBXNativeTarget "Sled" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				68EE7CCF8A24A0050F0BFCC5 /* Debug */,
+				D861EAF705709870BCE1D289 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4B944B1764DAFD19633A9A96 /* Build configuration list for PBXNativeTarget "SledUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C57A5973CAF5DAD1E3AC49D0 /* Debug */,
+				937AC572144FDCB14CB14AE7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7E24F3B68D28C9B9ACADB4EA /* Build configuration list for PBXProject "Sled" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				458133B0DEA19804301A2D27 /* Debug */,
+				683EBA443FB898FD6C4507B0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9721DCD40AF1D20521A6F55C /* Project object */;
+}
